@@ -1,8 +1,8 @@
 ### Dead Center Maps
-1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
-2. [Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
-3. [Mall](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-3-Mall)
-4. [Atrium](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-4-Atrium)
+1. [Hotel](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Center-1-Hotel)
+2. [Streets](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Center-2-Streets)
+3. [Mall](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Center-3-Mall)
+4. [Atrium](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Center-4-Atrium)
 
 <hr>
 
