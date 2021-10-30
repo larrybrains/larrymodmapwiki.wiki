@@ -29,8 +29,6 @@
 * The 2nd train car door automatically opens 20 seconds after the first one is opened.
 > **Developer Note:** This gives the tank an additional option for getting out of the train car, they can now choose to wait for the door to open to avoid the chip from coming out the front, and encourage survivors to aggressively push the tank to prevent a free escape.
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -39,6 +37,7 @@
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from being able to stand in a tree by the train car.
 
 ### Out of Bounds
 
@@ -46,10 +45,11 @@
 
 ### Nuisance & Quality of Life Changes
 * Clipped the fence leaning on the cooling tank in the saferoom to stop players from getting stuck.
+* Added missing glass to vehicles.
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
@@ -60,3 +60,5 @@
 ### Triggers
 
 ### Ladders
+* Added an infected ladder to climb on slanted roof by the burning barricade.
+<img src="https://i.imgur.com/xFLHdCj.jpeg" width="400">
