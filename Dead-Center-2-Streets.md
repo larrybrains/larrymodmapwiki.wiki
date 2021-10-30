@@ -28,19 +28,15 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the intensity of the event horde slightly.
+
 * Moved the cola to a new location outside the store room in the middle of the store.
 <img src="https://i.imgur.com/t8piKWK.jpg" width="400">
 
-* Added a crate as an alternative way up the stairs at the gun store exit.
-<img src="https://i.imgur.com/BwI3dcp.jpg" width="400">
-
 * Enabled 2 alarm cars after the event.
-
-### Saferoom Items
 
 ### Map Items
 * Added pickups for all of the alternative weapon skins in the gun store.
-* Added the Counter Strike: Source weapons to the gun store.
 
 ### Ammo Piles
 
@@ -52,7 +48,6 @@
 ### Exploits Blocked
 * Blocked survivors from standing on both of the white trucks.
 * Blocked survivors from climbing up all the generator poles.
-* Blocked survivors from standing on the edge of the tent at the start of the map.
 * Blocked survivors from standing on the hedges at the start of the map.
 * Blocked survivors from standing on the electrical box outside before the one way drop.
 * Blocked surviors from standing on the hedge up the stairs after the one way drop.
@@ -66,8 +61,9 @@
 * Blocked infected going too far out of bounds behind the street at the underpass near the start.
 
 ### Stuck Spots
-Blocked a stuck spot on top of the saferoom door barricade.
-Blocked a stuck spot on top of the saferoom photocopier.
+* Blocked a stuck spot on top of the saferoom door barricade.
+* Prevented a stuck spot on top of the saferoom photocopier.
+* Prevented a stuck spot on top of the Save 4 Less photocopier.
 
 ### Nuisance & Quality of Life Changes
 * Made all of the red trashbags on the map solid.
@@ -97,15 +93,22 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added a billboard by the walkway before the gun store.
 <img src="https://i.imgur.com/OBEa8ZB.jpg" width="400">
 
-* Added a crashed bus after the event.
-<img src="https://i.imgur.com/LE4BoS5.jpeg" width="400">
+* Added a crate as an alternative way up the stairs at the gun store exit.
+<img src="https://i.imgur.com/BwI3dcp.jpg" width="400">
 
-* Added some props by the end saferoom for extra spawns.
-    * Pictured: Bus, hedges, van.
+* Added a bus and concrete blocks after the event.
+<img src="https://i.imgur.com/60IOxrb.jpeg" width="400">
 
-<img src="https://i.imgur.com/vBWe4g4.jpg" width="400"> <img src="https://i.imgur.com/0ChoSAY.jpeg" width="400"> <img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
+* Added a bus near the first tent by the end saferoom.
+<img src="https://i.imgur.com/vBWe4g4.jpg" width="400">
 
-### Ladder Attack Nerf
+* Added hedges in the middle of the parking lot by the end saferoom.
+<img src="https://i.imgur.com/0ChoSAY.jpeg" width="400">
+
+* Added a van by the end saferoom
+<img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
+
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
