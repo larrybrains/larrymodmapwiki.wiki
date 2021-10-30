@@ -7,13 +7,13 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** 600  
-**larrymod 2.X:** 600  
+**Vanilla:** 600 <br> 
+**larrymod 2.X:** 600 <br>  
 **larrymod 3.0:** 600  
 
 ### Tank Ban Range
-**Vanilla:** N/A  
-**larrymod 2.X:** N/A  
+**Vanilla:** N/A <br>
+**larrymod 2.X:** N/A <br>
 **larrymod 3.0:** 49% - 55% <br>
 <img src="https://i.imgur.com/ymAGqJm.jpg" width="400">
 <img src="https://i.imgur.com/IFBIJQy.jpg" width="400">
@@ -21,8 +21,8 @@
 
 
 ### Event Horde Limit
-**Vanilla:** Infinite  
-**larrymod 2.X:** Infinite
+**Vanilla:** Infinite <br>  
+**larrymod 2.X:** Infinite <br>
 **larrymod 3.0:** Infinite
 
 <hr>
