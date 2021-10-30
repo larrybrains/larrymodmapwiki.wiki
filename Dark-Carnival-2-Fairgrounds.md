@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Made the weapon spawn in the Kiddyland kitchen always be a shotgun.
 * Added an uzi spawn to the Kiddyland kitchen.
@@ -105,9 +103,6 @@
 * Added an AC vent on the warehouse roof to reach the upper part and for spawns.
 * Added fences to the Kiddyland train tracks.
 * Added extra trains to the Kiddyland train tracks.
-* Added a blue tent by the buggies ride in Kiddyland.
-<img src="https://i.imgur.com/S5eEfRT.jpeg" width="400">
-
 * Added a small pipe to allow infected to jump from the slanted roof into the room above in Kiddyland. The pipe is only solid for infected.
 * Added fence covers to the fences under the pill room before the one way drop.
 * Added a vending machine and boxes under the pill room before the one way drop by the slide.
@@ -135,7 +130,7 @@
 
 > **Developer Note:** Survivors now have to take a bigger risk to block spawns here by separating further.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 * Extended the roof opposite the ladder to reduce unavoidable or unchippable spawns.
     * Only Hunters and Jockeys can reach the highest part of the roof.
 <img src="https://i.imgur.com/pW7LUaB.jpeg" width="400">
@@ -160,14 +155,13 @@
 * Added an infected ladder on the other side of the wall by the game buildings.
 * Added infected ladders to prevent infected being stuck out of bounds around the Peanut Gallery area.
 * Added infected ladders to the various shelves in the warehouse.
-> **Developer Note:** Since there are no longer any jesus spots in the warehouse, the shelves have been opened up to allow for another potential area to fight the tank. With the addition of these ladders, the infected will have a much easier time reaching the survivors here.
 * Added infected ladders to climb up the sides of the kiddyland ramp.
 * Added an infected ladder to climb into the monorail platform area from the tents at the bottom of the ramp.
 * Added an infected ladder to climb on the slanted room in Kiddyland.
 * Added infected ladders to the opposite sides of the Kiddyland telephone poles.
 * Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
+* Added an infected ladder to climb up the platform at the top of the slide.
 * Added an infected ladder to climb on the hotdog stand by the slide.
-> **Developer Note:** Survivors can jump on the hotdog stand legitimately, so the ladder allow infected to reach the survivors here instead of blocking it.
 * Added an infected ladder to climb over the carousel fence from the inside.
 * Added an infected ladder to climb on the tents above the button to start the event.
 
@@ -193,7 +187,5 @@
 <img src="https://i.imgur.com/Nie41ED.jpg" width="400">
 
 * Added a potential pill spawn to one of the game buildings.
-
-> **Fun Fact:** This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the other gamemodes on Dark Carnival were not finished before L4D2's release.
 
 <hr>
