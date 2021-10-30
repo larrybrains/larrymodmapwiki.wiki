@@ -8,13 +8,13 @@
 
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.X:** 600  
-**Rework:** 600  
+**larrymod 2.X:** 600  
+**larrymod 3.0:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** 49% - 55% <br>
+**larrymod 2.X:** N/A  
+**larrymod 3.0** 49% - 55% <br>
 <img src="https://i.imgur.com/ymAGqJm.jpg" width="400">
 <img src="https://i.imgur.com/IFBIJQy.jpg" width="400">
 * Ban range starts just before the one way drop, and ends by the stairs to get above the street.
@@ -22,26 +22,20 @@
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
-**Zonemod 1.9.X:** 120  
-**Rework:** 150  
+**larrymod 2.X:** Infinite <br>
+**larrymod 3.0:** Infinite <br>
 
 <hr>
 
 ### Director & Event Modification
 * Reduced the intensity of the event horde slightly.
-
-* Moved the cola to a new location outside the store room in the middle of the store.
-<img src="https://i.imgur.com/t8piKWK.jpg" width="400">
-
 * Enabled 2 alarm cars after the event.
 
 ### Map Items
-* Added pickups for all of the alternative weapon skins in the gun store.
 
 ### Ammo Piles
 
 ### Hittables
-* Removed the hittable police car from the bottom of the ramp by saferoom.
 * Moved the police car by the one way drop further down the street.
 <img src="https://i.imgur.com/zjyFwoy.jpg" width="400">
 
@@ -79,7 +73,7 @@
 * Added a street light to the street near the start behind the tent.
 <img src="https://i.imgur.com/CMgTBNj.jpg" width="400">
 
-* Added a hedge at the highway sign above the underpass street soinfected can jump on the sign to reach the other side.
+* Added a hedge at the highway sign above the underpass street so infected can jump on the sign to reach the other side.
 <img src="https://i.imgur.com/CrqYewm.jpeg" width="400">
 
 * Added a fence cover by the green dumpster.
@@ -111,14 +105,13 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
 ### Clips
 * Removed some infected clips added by the Last Stand update:
     * Opened up the area at the back of the street near the start.
-    * Opened up the at the back of the underpass.
+    * Opened up the area at the back of the underpass.
     * Opened up the area above the bridge near the start past the billboard.
     * Fully opened up the roof above the one way drop.
     * Removed a clip above the end saferoom.
