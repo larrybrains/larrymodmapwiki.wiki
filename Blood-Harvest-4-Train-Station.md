@@ -30,8 +30,6 @@
 ### Director & Event Modification
 * Removed scripted common spawns when the event is triggered.
 
-### Saferoom Items
-
 ### Map Items
 * Removed an unreachable pill spawn on the warehouse rafters.
 * Made both T1 guns always spawn in warehouse.
@@ -78,16 +76,16 @@
 * Added a train ore car to block the bridge entrance with a plank to cross onto it from the other train.
 <img src="https://i.imgur.com/h9xNtLG.jpeg" width="400">
 
-* Added a car transporter and cars on the bridge after the ore car.
-<img src="https://i.imgur.com/7CeHJdd.jpeg" width="400">
+* Added a train car and car on the bridge after the ore car.
+<img src="https://i.imgur.com/J0izMCD.jpeg" width="400">
 
-* Added a flat train car and hay bales after the car transporter.
+* Added a flat train car and hay bales by the scaffolding.
 <img src="https://i.imgur.com/Wnx0SIZ.jpeg" width="400">
 
 * Added a train car outside end saferoom.
 <img src="https://i.imgur.com/UPeGmf0.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
