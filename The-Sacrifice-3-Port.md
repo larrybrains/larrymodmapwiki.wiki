@@ -29,10 +29,7 @@
     * Last button: Spawns a tank very soon after being pressed, with no horde (unchanged).
 > **Developer Note:** Activating multiple generators will still behave in the same way, just acting as if the RNG had rolled the order specified above.
 * The finale now ends when the button on the bridge is pressed, removing the need to sacrifice a player at the end.
-> **Fun Fact:** Bill lives!
 * Removed the requirement for at least 2 survivors to be alive for the finale to continue.
-
-### Saferoom Items
 
 ### Map Items
 * Fixed finale pills disappearing.
@@ -49,10 +46,12 @@
 
 ### Nuisance & Quality of Life Changes
 * Disabled jukebox to prevent trolling.
+* Solidified awning on the store.
+* Added missing glass to vehicles.
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
