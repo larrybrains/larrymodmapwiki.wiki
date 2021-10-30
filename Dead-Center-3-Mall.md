@@ -7,83 +7,108 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** 700  
+**Vanilla:** 600  
 **Zonemod 1.9.X:** 600  
-**Rework:** 700  
+**Rework:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 64% - 68%  
-**Rework:** 64% - 68%  
-<img src="https://i.imgur.com/18AVNtZ.jpeg" width="400">
-<img src="https://i.imgur.com/3xDzDBf.jpg" width="400">
-* Ban range starts just before the event doors, and end at the top of the escalators.
+**Zonemod 1.9.X:** N/A  
+**Rework:** 49% - 55% <br>
+<img src="https://i.imgur.com/ymAGqJm.jpg" width="400">
+<img src="https://i.imgur.com/IFBIJQy.jpg" width="400">
+* Ban range starts just before the one way drop, and ends by the stairs to get above the street.
+
 
 ### Event Horde Limit
-**Vanilla:** Infinite<br>
-**Zonemod 1.9.X:** 180  
-**Rework:** Infinite<br>
+**Vanilla:** Infinite  
+**Zonemod 1.9.X:** 120  
+**Rework:** 150  
 
 <hr>
 
 ### Director & Event Modification
-* Survivors are forced to take the lower path instead of going through the Just For Kidz store.
-* The Just For Kidz store window has been opened up so tanks do not have to go through the vent next to the store.
-* Modified escalator spawns:
-    * The two lower escalators at the event always spawn.
-    * The standard versus escalator for the upper floor at the event always spawns.
-    * The lower escalator that faces towards the end saferoom always spawns.
-    * The standard versus escalator for the upper floor by the end saferoom always spawns.
-    * The lower escalator near the end saferoom that faces towards the saferoom always spawns.
-* The items on the standard path to the event through the store have been removed. This does not include the items in the Just For Kidz store itself.
-> **Developer Note:** Survivors can choose to shop for ammo, weapons and pills in the store if they need to.
-* Removed a script that caused natural hordes to spawn before the event.
-* Removed a script that caused natural hordes to spawn after stopping the event.
+* Reduced the intensity of the event horde slightly.
 
-### Saferoom Items
+* Moved the cola to a new location outside the store room in the middle of the store.
+<img src="https://i.imgur.com/t8piKWK.jpg" width="400">
+
+* Enabled 2 alarm cars after the event.
 
 ### Map Items
-* Removed an impossible to reach item spawn at the start of the map.
-* Added guareneteed shotgun and SMG spawns to the back corner before the event path.
-* The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall from the room it was in.
+* Added pickups for all of the alternative weapon skins in the gun store.
 
 ### Ammo Piles
-* Added an ammo pile by the gun spawn after the 2nd set of escalators.
-* Added an ammo pile on the boxes after the stairs on the event path.
-* Ammo is now available in the Just For Kidz store at the event (was removed in previous configs).
 
 ### Hittables
-* Moved the hand truck at the start of the event path to a less obtrusive position.
+* Removed the hittable police car from the bottom of the ramp by saferoom.
+* Moved the police car by the one way drop further down the street.
+<img src="https://i.imgur.com/zjyFwoy.jpg" width="400">
 
 ### Exploits Blocked
-* Blocked standing on a door frame by the drop leading to the event.
-* Blocked the jump to skip the upper path leading to the end saferoom.
+* Blocked survivors from standing on both of the white trucks.
+* Blocked survivors from climbing up all the generator poles.
+* Blocked survivors from standing on the hedges at the start of the map.
+* Blocked survivors from standing on the electrical box outside before the one way drop.
+* Blocked surviors from standing on the hedge up the stairs after the one way drop.
+* Blocked survivors from being able to stand on the highway sign on the street under the walkway.
+* Blocked survivors from standing on the fence at the end of the street under the walkway.
+* Removed a traffic barrel that could be used to skip taking the stairs at the street under the walkway.
+* Blocked survivors from standing on top of and behind fence above the stairs leading to the walkway.
 
 ### Out of Bounds
+* Blocked players from getting out of bounds above the start saferoom.
+* Blocked infected going too far out of bounds behind the street at the underpass near the start.
 
 ### Stuck Spots
+* Blocked a stuck spot on top of the saferoom door barricade.
+* Prevented a stuck spot on top of the saferoom photocopier.
+* Prevented a stuck spot on top of the Save 4 Less photocopier.
 
 ### Nuisance & Quality of Life Changes
-* Made the office chair used for the return shortcut solid.
-* Added a platform to allow infected to reach the top floor from a ladder by the main event escalator.
-* Removed some glass panels around the event to help the infected.
-* Removed some glass panels around the end saferoom to help the infected.
-* Removed a glass panel that was inside another glass panel.
+* Made all of the red trashbags on the map solid.
+* Added a highway sign by the one way drop to show where the skybox / invisible wall cuts through the map.
+<img src="https://i.imgur.com/oPnXWN6.jpeg" width="400">
+
+* Ghost SI can now pass through the Save 4 Less doors before the event has started.
+* Improved clipping on various car stoppers around the parking lot / event area.
+* Blocked LOS under the van by the stores.
+* Removed the 2 traffic barrels in front of the police car in the event area.
 
 ### Props
-* Added covers and props to various fences around the map.
-* Added props to divide the area before the drop where survivors frequently fight tanks.
-<img src="https://i.imgur.com/9EDJixQ.jpeg" width="400">
-<img src="https://i.imgur.com/83c5Tkw.jpeg" width="400">
+* Added a street light to the street near the start behind the tent.
+<img src="https://i.imgur.com/CMgTBNj.jpg" width="400">
 
-* Added a desk to block survivors from standing in a safe spot on the drop leading to the event.
-<img src="https://i.imgur.com/RtXJkhM.jpg" width="400">
+* Added a hedge at the highway sign above the underpass street soinfected can jump on the sign to reach the other side.
+<img src="https://i.imgur.com/CrqYewm.jpeg" width="400">
 
-* Added a vending machine to help survivors return back over the drop.
-* Added kiosks by the escalator leading to the end saferoom.
-* Added some boxes and plywood by the end saferoom.
+* Added a fence cover by the green dumpster.
+* Added some plywood by the green dumpster to make spawning here slightly easier.
+<img src="https://i.imgur.com/llh4KQP.jpeg" width="400">
 
-### Ladder Attack Nerf
+* Added fences to the small platform with a tree up the stairs before the walkway.
+<img src="https://i.imgur.com/DxqcWhk.jpg" width="400">
+
+* Added boxes to the walkway before the gun store.
+* Added a billboard by the walkway before the gun store.
+<img src="https://i.imgur.com/OBEa8ZB.jpg" width="400">
+
+* Added a crate as an alternative way up the stairs at the gun store exit.
+<img src="https://i.imgur.com/BwI3dcp.jpg" width="400">
+
+* Added a bus and concrete blocks after the event.
+<img src="https://i.imgur.com/60IOxrb.jpeg" width="400">
+
+* Added a bus near the first tent by the end saferoom.
+<img src="https://i.imgur.com/vBWe4g4.jpg" width="400">
+
+* Added hedges in the middle of the parking lot by the end saferoom.
+<img src="https://i.imgur.com/0ChoSAY.jpeg" width="400">
+
+* Added a van by the end saferoom
+<img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
+
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
@@ -91,16 +116,44 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Removed some infected clips added by the Last Stand update:
+    * Opened up the area at the back of the street near the start.
+    * Opened up the at the back of the underpass.
+    * Opened up the area above the bridge near the start past the billboard.
+    * Fully opened up the roof above the one way drop.
+    * Removed a clip above the end saferoom.
 
 ### Triggers
+* Removed an "ambush" trigger before the walkway to the gun store that caused the director to only spawn chargers.
 
 ### Ladders
-* Added ladders to climb over some of the added in props.
+* Added a ladder to prevent infected from getting stuck behind the barricade at the back of the street near the start.
+* Added a ladder to get over the hedges from the side at the bottom of the ramp near the start.
+<img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
 
-### End Saferoom Route Reword
-* The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
-* The small gap in the fences where survivors enter the room has been blocked.
-* Added kiosks along the new route for spawns.
-<img src="https://i.imgur.com/NAh9NCi.jpeg" width="400">
+* Added a ladder to get above the back of the underpass.
+<img src="https://i.imgur.com/WB0ebCz.jpeg" width="400">
+
+* Added a ladder to climb over the fence at the back of the underpass.
+<img src="https://i.imgur.com/cjTApQj.jpg" width="400">
+
+* Added a ladder to prevent infected from getting stuck behind the fence at the back of the underpass.
+* Added a ladder to get on the roof before the one way drop from the opposite side.
+<img src="https://i.imgur.com/0VETqp8.jpeg" width="400">
+
+* Added a ladder to climb onto the street from under the walkway.
+<img src="https://i.imgur.com/fg99SaS.jpeg" width="400">
+
+* Added a ladder to climb up the fence onto the raised platform by the van at the event.
+<img src="https://i.imgur.com/jqXyEKH.jpg" width="400">
+
+* Added an infected ladder to get over the bus after the event.
+<img src="https://i.imgur.com/VGowNg4.jpg" width="400">
+
+* Added an infected ladder to get over the fence by porta potties after the event.
+<img src="https://i.imgur.com/dnqFVFS.jpeg" width="400">
+
+* Added a ladder to climb onto the tent at the end of the map.
+<img src="https://i.imgur.com/Nl5snEq.jpeg" width="400">
 
 <hr>
