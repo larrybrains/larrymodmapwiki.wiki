@@ -14,7 +14,7 @@
 ### Tank Ban Range
 **Vanilla:** N/A  
 **larrymod 2.X:** N/A  
-**larrymod 3.0** 49% - 55% <br>
+**larrymod 3.0:** 49% - 55% <br>
 <img src="https://i.imgur.com/ymAGqJm.jpg" width="400">
 <img src="https://i.imgur.com/IFBIJQy.jpg" width="400">
 * Ban range starts just before the one way drop, and ends by the stairs to get above the street.
