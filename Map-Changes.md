@@ -1,4 +1,4 @@
-### **[Releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** / **[Changelog](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**
+### **[Changelog](https://steamcommunity.com/groups/larrysl4d2realism/announcements/listing)**
 
 <hr>
 
