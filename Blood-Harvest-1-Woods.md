@@ -1,76 +1,82 @@
-### Dead Air Maps
-1. [Greenhouse](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Air-1-Greenhouse)
-2. [Crane](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Air-2-Crane)
-3. [Construction Site](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Air-3-Construction-Site)
-4. [Terminal](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Air-4-Terminal)
-5. [Runway](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Air-5-Runway)
+### Blood Harvest Maps
+1. [Woods](https://github.com/larrybrains/larrymodmapwiki/wiki/Blood-Harvest-1-Woods)
+2. [Tunnel](https://github.com/larrybrains/larrymodmapwiki/wiki/Blood-Harvest-2-Tunnel)
+3. [Bridge](https://github.com/larrybrains/larrymodmapwiki/wiki/Blood-Harvest-3-Bridge)
+4. [Train Station](https://github.com/larrybrains/larrymodmapwiki/wiki/Blood-Harvest-4-Train-Station)
+5. [Farmhouse](https://github.com/larrybrains/larrymodmapwiki/wiki/Blood-Harvest-5-Farmhouse)
 
 <hr>
 
 ### Distance Points
-**Vanilla:** 800<br>
-**Zonemod 1.9.X:** 800<br>
-**Rework:** 800<br>
+**Vanilla:** 400 <br>
+**Zonemod 1.9.X:** 300 <br>
+**Rework:** 300 <br>
 
 ### Tank Ban Range
-**Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** 0% - 57% <br>
+**Rework:** 0% - 50% <br>
+<img src="https://i.imgur.com/q4aL2Cp.jpg" width="400">
+* Ban range starts at the start of the map, and ends before the rope bridge.
 
 ### Event Horde Limit
-**Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* Fixed finale pills disappearing.
+* Added a fire axe in a tree outside the saferoom.
+* Added a potential pistol spawn on top of a car outside the trailer.
+* Added a shotgun spawn outside the trailer.
+* Added an SMG spawn inside the trailer.
 
 ### Ammo Piles
+* Made the ammo pile in the trailer always spawn.
 
 ### Hittables
-* Restored original hittable placements.
-<img src="https://i.imgur.com/xg5M4DC.jpeg" width="400">
+* Made the 2 cars outside the trailer unhittable and spawn in their exact L4D1 positions.
 
 ### Exploits Blocked
 
 ### Out of Bounds
+* Prevented infected from going out of bounds around the edges of the map.
+* Prevented infected from going behind the tree cards around the edges of the map.
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
-* Blocked LOS under food truck by the front of the plane.
-* Added missing textures to airport roof.
 
 ### Props
-* Added a crashed plane by the wall of fire.
-<img src="https://i.imgur.com/TbNmkRM.jpeg" width="400">
+* Added some tree clusters near the saferoom to reduce death charge potential on the first hit.
+<img src="https://i.imgur.com/IQXDJXO.jpg" width="400">
 
-* Added a luggage pile by the front of the escape plane.
-<img src="https://i.imgur.com/m6RojOL.jpeg" width="400">
-
-* Added crates by the fuel truck.
-<img src="https://i.imgur.com/e8R0KwL.jpeg" width="400">
+* Added an AC unit to the trailer roof.
+* Added some rocks near the end saferoom.
 
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Removed the plane crash sound.
-* Removed some loud ambient fire sounds.
-* Fade out the fuel pump sound after a few seconds and reduce the volume of the escape sequence.
 
 ### Particles and Visual Effects
-* Removed the plane crash screen shake.
+* Reduced density of fog in the first half of the map to match the second half of the map.
 
 ### Clips
-* Remove TLS clips:
-    * Angled survivor clip over one of the boarding gates.
+* Removed TLS clips:
+    * Clip behind starting saferoom.
+    * Clips between cliff before bridge.
+    * Clips behind rocks near the trailer.
+    * Clips on roofs in train depot.
+    * Clips above the end saferooom.
 
 ### Triggers
 
 ### Ladders
-* Added an infected ladder to get on the airport roof from above the saferoom.
-<img src="https://i.imgur.com/OmLD2Jd.jpeg" width="400">
+* Added infected ladders to get out of the valley by the saferoom.
+* Added an infected ladder to get on the cliff to the left of the saferoom.
+<img src="https://i.imgur.com/1Arvjtu.jpeg" width="400">
+
+* Added an infected ladder to get on the end saferoom roof.
