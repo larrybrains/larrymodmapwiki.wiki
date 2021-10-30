@@ -27,10 +27,8 @@
 ### Director & Event Modification
 * The event will now stop once survivors reach the saferoom.
 
-### Saferoom Items
-* Added a pistol spawn to the saferoom.
-
 ### Map Items
+* Added a pistol spawn to the saferoom.
 * Made the spawn by the gazebo always be a magnum.
 * Made the weapons in the barn always spawn a shotgun and SMG.
 * Removed pills that spawn in an inaccessible room.
@@ -93,6 +91,7 @@
 > **Developer Note:** This should allow for more potential spawns here and add a bit of variety.
 * Fixed LOS issues on the carnival signs before the barn.
 * Clipped the barn roof to allow infected to take survivors off the edges on the lower sections.
+* Solidified a non-solid shrub by the one way drop.
 
 ### Props
 * Added an openable porta potty by the gazebo.
@@ -110,7 +109,7 @@
 
 * Added 2 additional porta potties at the end of the event.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Stopped the Moustachio dialogue from playing more than once.
