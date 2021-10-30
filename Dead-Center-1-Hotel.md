@@ -8,13 +8,13 @@
 
 ### Distance Points
 **Vanilla:** 500 <br>
-**Zonemod 1.9.X:** 400 <br>
-**Rework:** 400 <br>
+**larrymod 2.X:** 400 <br>
+**larrymod 3.0:** 400 <br>
 
 ### Tank Ban Range
 **Vanilla:** 0% - 60% <br>
-**Zonemod 1.9.X:** 28% - 82% <br>
-**Rework:** 0% - 24% / 38% - 79% <br>
+**larrymod 2.X:** 28% - 82% <br>
+**larrymod 3.0:** 0% - 24% / 38% - 79% <br>
 <img src="https://i.imgur.com/ECp06ef.jpg" width="400"><br>
 <img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
 * The first ban range starts from the start of the map, end ends after the first 2 sets of rooms.
@@ -22,8 +22,7 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod:** N/A <br>
 
 <hr>
 
@@ -31,7 +30,6 @@
 * The survivors must now call the elevator up to them, starting a panic event!
     * Press the glowing elevator call button to start the event.
     * The event lasts about 30 seconds from pressing the button to the doors opening
-* Removed scripted zombie spawns that fall through the windows at the end saferoom
 
 ### Map Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
@@ -71,8 +69,6 @@
 
 ### Props
 * Added an AC unit in the saferoom for the weapon spawns and a potential SI spawn.
-* Added railings around the first outside section to reduce the ease of death charges.
-<img src="https://i.imgur.com/jpgMKPT.jpg" width="400">
 
 * Added a vending machine in the room before the elevator for spawns.
 * Added some vending machines to the banquet hall for some extra spawns.
@@ -93,22 +89,13 @@
 * Solidified railings in the elevator, allowing players to stand on them.
 
 ### Map Sounds
-* Removed the chopper sound effect during the intro.
-* Removed various sounds from the hotel burning and collapsing.
+* Reduced the volumne of the chopper sound effect during the intro.
 
 ### Particles and Visual Effects
-* Removed various effects from the hotel burning and collapsing.
-* Reduced the density of the fog and smoke on the ground floor.
-* Removed the contrast effect on the ground floor to improve visibility.
 
 ### Clips
 
 ### Triggers
 * Removed the push triggers around the fires on the ground floor.
-* Reduced the damage of the 2 overlapping fire triggers before the end saferoom to 8 damage each (from 10).
-<img src="https://i.imgur.com/fBTaq7Q.jpg" width="400">
-
-> **Developer Note:** These fire triggers did far more damage than any other fire on this map. The damage was changed to reduce the chance of incapping a survivor here resulting a guarrenteed kill, but still keeping it dangerous.
-* Infected will no longer be killed by going near the glass above the end saferoom area.
 
 ### Ladders
