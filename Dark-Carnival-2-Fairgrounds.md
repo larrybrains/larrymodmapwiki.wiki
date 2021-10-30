@@ -18,8 +18,8 @@
 **larrymod 3.0:** N/A  
 
 ### Event Horde Limit
-**Vanilla:** Infinite
-**larrymod 2.X:** Infinite
+**Vanilla:** Infinite<br>
+**larrymod 2.X:** Infinite<br>
 **larrymod 3.0:** Infinite
 
 <hr>
