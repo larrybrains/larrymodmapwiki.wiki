@@ -10,33 +10,23 @@
 ### Distance Points
 **Vanilla:** 700<br>
 **Zonemod 1.9.X:** 500<br>
-**Rework:** 700<br>
+**Rework:** 500<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A<br>
 **Zonemod 1.9.X:** N/A<br>
-**Rework:** 80% - 100%<br>
-<img src="https://i.imgur.com/dJChyHX.jpeg" width="400">
-
-* Ban range starts just before the metal detectors and lasts for the rest of the map
+**Rework:** N/A<br>
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** No gauntlet<br>
-**Rework:** N/A<br>
+**Zonemod 1.9.X:** Removed metal detector gauntlet<br>
+**Rework:** Removed metal detector gauntlet<br>
 
 <hr>
 
 ### Director & Event Modification
 * Removed scripted common spawns from both events.
-* Reworked the metal detector gauntlet event:
-    * Significantly reduced the intensity of the horde during the event.
-    * Added a button to end the event early.
-<img src="https://i.imgur.com/SuQ3viG.jpeg" width="400">
-
-* The event will end when the survivors reach the saferoom (regardless of the added button).
-
-### Saferoom Items
+* The metal detector event will end when the survivors reach the saferoom (if event is enabled).
 
 ### Map Items
 * Made the guns after the conference rooms always be a shotgun and SMG.
@@ -90,7 +80,7 @@
 * Added a small departure desk by the end saferoom.
 <img src="https://i.imgur.com/wbRCPTd.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Metal detector event alarm fades out after a few seconds.
