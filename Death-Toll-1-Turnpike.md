@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added a magnum on the car by the bridge.
 * Removed pills in the room above the end saferoom.
@@ -69,7 +67,7 @@
 * Added a bus outside the saferoom.
 <img src="https://i.imgur.com/ATTyQnb.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
@@ -82,9 +80,6 @@
 ### Triggers
 
 ### Ladders
-* Added an infected ladder to climb on the cliff above the saferoom at the bridge.
-<img src="https://i.imgur.com/0T01mFM.jpeg" width="400">
-
 * Fixed getting knocked off infected ladder on cliff by the bridge.
 * Fixed getting knocked off infected ladder on cliff by the end saferoom.
 
