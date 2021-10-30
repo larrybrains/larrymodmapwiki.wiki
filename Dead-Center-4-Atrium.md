@@ -8,18 +8,18 @@
 
 ### Distance Points
 **Vanilla:** 800  
-**Zonemod 1.9.X:** 800  
-**Rework:** 800  
+**larrymod 2.X:** 800  
+**larrymod 3.0:** 800  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
