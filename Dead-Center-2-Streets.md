@@ -22,13 +22,12 @@
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
-**larrymod 2.X:** Infinite <br>
-**larrymod 3.0:** Infinite <br>
+**larrymod 2.X:** Infinite
+**larrymod 3.0:** Infinite
 
 <hr>
 
 ### Director & Event Modification
-* Reduced the intensity of the event horde slightly.
 * Enabled 2 alarm cars after the event.
 
 ### Map Items
