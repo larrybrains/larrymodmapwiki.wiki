@@ -99,3 +99,6 @@
 * Removed the push triggers around the fires on the ground floor.
 
 ### Ladders
+
+### Spit Block
+* Spit does not deal damage in the elevator.
