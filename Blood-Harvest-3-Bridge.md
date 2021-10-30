@@ -31,10 +31,8 @@
 * Removed scripted common spawns when the event is triggered.
 * The event will now stop once survivors reach the saferoom.
 
-### Saferoom Items
-* Added a magnum spawn in saferoom.
-
 ### Map Items
+* Added a magnum spawn in saferoom.
 * Added a potential melee spawn on the shelves in the room after the ramp.
 * Made both T1 weapons spawn on the table by the tunnel exit.
 
@@ -60,6 +58,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Improved visual collision of rock cliff by the ramp.
+* Solidified a non-solid tree by the bridge.
 * Made the top section of the collapsed bridge block LOS.
 
 ### Props
@@ -67,7 +66,7 @@
 * Added an old tree by the end saferoom.
 * Added rocks by the end saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
