@@ -24,10 +24,8 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-* Ensured a shotgun and SMG will always spawn in the saferoom.
-
 ### Map Items
+* Ensured a shotgun and SMG will always spawn in the saferoom.
 * Fixed finale pills disappearing.
 
 ### Ammo Piles
@@ -44,10 +42,11 @@
 
 ### Nuisance & Quality of Life Changes
 * Disabled the jukebox to prevent trolling.
+* Solidified awning on the store.
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
