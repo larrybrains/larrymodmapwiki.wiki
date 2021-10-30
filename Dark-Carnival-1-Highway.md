@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added shotgun and SMG spawns to the corner room on the upper floor before the one way drop.
 
@@ -40,6 +38,9 @@
     * The item spawns on and after the drop will not spawn extra ammo piles.
 
 ### Hittables
+* Added a hittable dumpster outside the saferoom.
+<img src="https://i.imgur.com/gLuqkCo.jpeg" width="400">
+
 * Added an alarm car on the highway before the one way drop.
 <img src="https://i.imgur.com/cyryyka.jpg" width="400">
 
@@ -63,6 +64,7 @@
 ### Nuisance & Quality of Life Changes
 * Improved clipping on the car window on the left path exiting the saferoom.
 * Improved clipping on the back of the white taxi outside the saferoom so players can jump on it reliably.
+* Solidified non-solid shrubs by the saferoom.
 * The door for the smoker pull at the billboard spawns in an open position.
 * Added windows to trucks that didn't have glass.
 * Clipped the car stoppers in both parking lots to prevent players getting stuck.
@@ -109,11 +111,10 @@
 <img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">
 
 * Added some fence covers around the end saferoom area.
-
 * Added concrete blocks and ramps to the end saferoom roof
 <img src="https://i.imgur.com/mEPR6PA.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
