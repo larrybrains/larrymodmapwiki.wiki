@@ -33,11 +33,9 @@
     * The event lasts about 30 seconds from pressing the button to the doors opening
 * Removed scripted zombie spawns that fall through the windows at the end saferoom
 
-### Saferoom Items
+### Map Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
 * Added a fireaxe to the saferoom stairwell.
-
-### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
 * Added a single pickup Pump Shotgun and Unsilenced SMG on a table by the cleaning cart on the corner of the first hallway.
 <img src="https://i.imgur.com/YGMc7Th.jpg" width="400">
@@ -66,7 +64,7 @@
 ### Stuck Spots
 * Blocked a stuck spot on top of the suitcase pile before the kitchen.
 * Blocked a stuck spot on top of the saferoom door barricade.
-* Blocked a stuck spot on top of the saferoom photocopier.
+* Prevented a stuck spot on top of the saferoom photocopier.
 
 ### Nuisance & Quality of Life Changes
 * Removed the window by the elevator that can occasionally prevent death charges and ledge hangs.
@@ -78,12 +76,21 @@
 
 * Added a vending machine in the room before the elevator for spawns.
 * Added some vending machines to the banquet hall for some extra spawns.
-* Added some extra props by the end saferoom for spawns.
-    * Pictured: Baggage cart, dressers, hotel chair, luggage pile.
+* Added drinks machines behind the check-in desk by the end saferoom.
+<img src="https://i.imgur.com/WwhBFYF.jpeg" width="400">
 
-<img src="https://i.imgur.com/OfjcNPu.jpeg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
+* Added a baggage cart by the end saferoom.
+* Added dressers by the end saferoom.
+<img src="https://i.imgur.com/OfjcNPu.jpeg" width="400">
 
-### Ladder Attack Nerf
+* Added a hotel chair by the end saferoom.
+<img src="https://i.imgur.com/fhUBUxq.jpg" width="400">
+
+* Added a luggage pile by the end saferoom
+<img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
+
+### Ladder / Elevator Attack Nerf
+* Solidified railings in the elevator, allowing players to stand on them.
 
 ### Map Sounds
 * Removed the chopper sound effect during the intro.
@@ -105,12 +112,3 @@
 * Infected will no longer be killed by going near the glass above the end saferoom area.
 
 ### Ladders
-
-<hr>
-
-### Spit Block
-* Spit does not deal damage in the elevator.
-
-### Tank Spawn Fix
-* Tanks that spawn on the ground floor before the survivors have reached the elevator will be warped up to the elevator.
-> **Developer Note:** Tanks will not spawn here with the current ban range.
