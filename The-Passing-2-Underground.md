@@ -33,8 +33,6 @@
 
 * The event will now stop once survivors reach the stairs by the saferoom.
 
-### Saferoom Items
-
 ### Map Items
 * Removed some useless pill spawns near the beginning and end of the map.
 * Added a pill cabinet in the jazz club.
@@ -57,6 +55,7 @@
 * Blocked survivors from standing on the food cart outside the jazz club.
 * Blocked survivors from standing on the electrical box outside the jazz club.
 * Blocked survivors from getting behind the pipes in the corner at the start of the jazz club underground.
+* Prevented players from being able to block the gates in the sewer from opening.
 
 ### Out of Bounds
 * Blocked survivors from getting stuck out of bounds behind an alley near the saferoom.
@@ -116,7 +115,7 @@
 <img src="https://i.imgur.com/Y4p5UoS.jpeg" width="400">
 <img src="https://i.imgur.com/cnZLDtD.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Both event alarms fade out after a few seconds.
