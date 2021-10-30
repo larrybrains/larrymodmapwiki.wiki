@@ -9,26 +9,24 @@
 
 ### Distance Points
 **Vanilla:** 500  
-**Zonemod 1.9.X:** 500  
-**Rework:** 500  
+**larrymod 2.X:** 500  
+**larrymod 3.0:** 500  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
-**Vanilla:** Infinite  
-**Zonemod 1.9.X:** 120  
-**Rework:** 120  
+**Vanilla:** Infinite
+**larrymod 2.X:** Infinite
+**larrymod 3.0:** Infinite
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* Made the weapon spawn in the Kiddyland kitchen always be a shotgun.
-* Added an uzi spawn to the Kiddyland kitchen.
 
 ### Ammo Piles
 * Added an ammo pile before the Kiddyland ramp.
@@ -144,7 +142,7 @@
 ### Particles and Visual Effects
 
 ### Clips
-* Removed some infected clips added by the Last Stand update: 
+* Removed some infected clips added by the Last Stand update:
     * Opened up the area behind the closed ride in Kiddyland.
 	* Opened by the area above and behind the end saferoom.
 
