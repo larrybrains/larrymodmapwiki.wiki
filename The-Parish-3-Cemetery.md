@@ -31,8 +31,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Removed 2 pill spawns outside the saferoom.
 * Removed 1 pill spawn from the dark room under the bus drop, where 2 sets could spawn together.
@@ -50,6 +48,8 @@
     * Other nearby ammo piles will no longer spawn as they no longer serve a purpose.
 
 ### Hittables
+* Added a hittable car behind the fence outside the saferoom.
+<img src="https://i.imgur.com/wI6R3u1.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the fence next to the saferoom.
@@ -121,7 +121,8 @@
 * Extended the wall by the cemetery entrance
 <img src="https://i.imgur.com/ycFeS1K.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
+* Added a pipe to stand on at the sewer ladder.
 * Added guard railings at the top of the sewer exit ladder.
 <img src="https://i.imgur.com/T266YHI.jpg" width="400">
 
@@ -169,4 +170,4 @@
 <hr>
 
 ### Spit Block
-* Spit does not deal damage on the ladder at the sewer exit.
+* Spit does not deal damage at the drop into the sewer.
