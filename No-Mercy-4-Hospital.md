@@ -26,12 +26,11 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
 * Added an ammo pile in the lobby kitchen area.
+* Added an ammo pile after the elevator.
 
 ### Hittables
 
@@ -49,7 +48,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
@@ -63,12 +62,8 @@
 * Made the vents in the elevator area break when player infected stand on them.
 
 ### Ladders
-* Infected ladder on other side of the lobby.
-<img src="https://i.imgur.com/ZKBVH1F.jpeg" width="400">
-
-* Infected ladder to climb into collapsed ceiling by the elevator.
+* Added an infected ladder to climb into collapsed ceiling by the elevator.
 <img src="https://i.imgur.com/VJg4yZL.jpeg" width="400">
 
-* Infected ladders to climb over scaffolding after the elevator.
+* Added an infected ladder to climb over scaffolding after the elevator.
 <img src="https://i.imgur.com/zSGbW0t.jpeg" width="400">
-<img src="https://i.imgur.com/JcvDSle.jpeg" width="400">
