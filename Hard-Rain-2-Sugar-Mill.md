@@ -8,15 +8,17 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** 400  
-**Zonemod 1.9.X:** 400  
-**Rework:** 400  
+**Vanilla:** 500  
+**Zonemod 1.9.X:** 500  
+**Rework:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** 0% - 20%
-* Ban range ends when survivors exit the burger tank.  
+**Zonemod 1.9.X:** 80% - 100%  
+**Rework:** 80% - 100%  
+<img src="https://i.imgur.com/E7OOE1v.jpeg" width="400">
+
+* Ban range starts at the top of the stairs leading to the elevator, and lasts for the rest of the map.
 
 ### Event Horde Limit
 **Vanilla:** N/A  
@@ -26,120 +28,98 @@
 <hr>
 
 ### Director & Event Modification
-* Every alarm car is active.
-
-### Saferoom Items
-* The guns outside the burger tank are single pickup only, and always a pump shotgun and unsilenced uzi.
-* Added a single pickup magnum outside the burger tank.
-* The guns in the burger tank are always a chrome shotgun and silenced uzi.
+* Fix multiple unwanted witches from being spawned.
 
 ### Map Items
 * Removed health cabinets from the map.
-* Removed the hunting rifle spawn in the treehouse.
-* The guns in the house by the sugarmill saferoom will always spawn a shotgun and SMG.
-* Removed inaccessible item spawns from the playground saferoom.
+* Forced each weapon spawn group to always have a shotgun and SMG.
+* Removed some useless / unreachable item spawns.
+    * In the ducatel building by the construction site, and one under the map.
 
 ### Ammo Piles
-* Added an ammo pile on the table by the playground.
-* Added an ammo pile on the tarp covered boxes by the garage sale / treehouse.
+* Added an ammo pile in the trailer at the start of the mill.
+* Added an ammo pile in the locker room.
+* Added an ammo pile in the shack by the elevator.
 
 ### Hittables
 
 ### Exploits Blocked
-* Fixed a jesus spot on a table in the burger tank.
-* Blocked survivors from getting on the taller building by the burger tank.
-* Blocked survivors from skipping the ladder by playground by using a tickrate dependent jump.
-* Blocked survivors from standing on the tree by the playground.
-* Blocked survivors from standing on the hedges and fences by the playground / burned building.
-* Blocked survivors from getting on top of all the buildings by the playground.
+* Blocked survivors from standing in a window of the ducatel building by the construction site to skip to the upper floor.
+* Blocked survivors from standing on the awning of the ducatel building by the construction site.
+* Blocked survivors from standing on the truck in the construction site.
+* Blocked survivors from standing on the transformer in the construction site.
+* Blocked survivors from using various unintended / tickrate dependent jumps to get on top of the collapsed silo area.
+* Blocked survivors from standing on the trailer by the collapsed silos.
+* Blocked survivors from climbing the broken wall by the trailer building.
+* Blocked survivors from climbing on top of a silo by the 2 shacks on higher tickrates.
+* Blocked survivors from standing on the 2 shacks.
 * Blocked survivors from climbing on all the generator poles.
-* Blocked survivors from standing on the hedges by the trailer, between the playground and ambulance.
-* Blocked survivors from getting on the elevated house roof, and the house next to it.
-* Blocked survivors from standing on the fences by the elevated house.
-* Blocked survivors from getting on the elevated house by the ambulance.
-* Blocked survivors from getting on the building and tree behind the treehouse.
-* Blocked survivors from jumping on the white fence by the garage sale to jump onto the roof (replaced TLS clip with more precise one).
-* Blocked survivors from standing on the shrubs by the sugarmill saferoom.
-* Blocked survivors from standing on the fence by the sugarmill saferoom.
+* Blocked survivors from jumping over the white cooling tank in the grinder area.
+* Fixed a jesus spot on the spool by the 2 silos.
+* Blocked survivors from standing on the fences by the 2 silos near the elevator.
+* Blocked survivors from standing on the truck by the warehouse near the elevator.
+* Blocked survivors from standing on the fences by the gas station.
+* Blocked survivors from standing on the edge of the truck by the gas station.
 
 ### Out of Bounds
 
 ### Stuck Spots
-* Prevented players from getting stuck by the green house near the playground.
+* Added a pipe to stop players getting stuck by the white cooling tank in the grinder area.
 
 ### Nuisance & Quality of Life Changes
-* Added clipping to make the jump from the pickup truck to the awning by the burger tank possible on all tickrates.
-* Added clipping to the tree by the burger tank that is floating and could cause players to get stuck.
-* Added plywood by the ladder on the collapsed fence to fix visibility issues at certain angles.
-* Added windows to all vehicles without any windows.
-* Added clipping on the pickup truck by the ladder by the playground to stop players getting stuck.
-* Added clipping on the balcony by the playground.
-* Added clipping to the blue SUV by the garage sale to stop players getting stuck and make it easier to jump onto.
-* Added clipping on the green dumpster by the sugarmill saferoom.
+* Added clipping to windows in the ducatel building by the construction site to stop players getting stuck.
+* Added clipping to floating tree in construction site to stop players getting stuck.
+* Added clipping to various debris piles throughout the map to stop players getting stuck.
+* Added clipping to floating tree by the collapsed silos to stop players getting stuck.
+* Added clipping to the door on the small shack by the ramp.
+* Added clipping to return point by the ramp drop near the grinder area to stop players getting stuck.
+* Improved clipping in grinder area, removed Valve's clipping that prevented survivors from jumping in some places.
+* Added additional wire spools by the 2 silos, to indicate a badly placed clip brush that could block players.
+> **Developer Note:** These wire spools **can** be pounced off since they are inside a clip brush.
+<img src="https://i.imgur.com/KarlQEi.jpeg" width="400">
+
+* Added a pipe between a truck and silo to indicate that the gap is too small to fit through.
+* Added clipping on the platform by the elevator so that players don't need to jump to get on it in certain places.
+* Added plywood behind a TLS infected ladder on the gas station roof for visibility.
+* Added missing windows to pickup truck by the gas station.
+* Added some preventative measures to fix rare cases of tanks spawning under the map before the elevator.
 
 ### Props
-* Added a tree near the collapsed fence by the burger tank.
-<img src="https://i.imgur.com/IqeFKJH.jpg" width="400">
+* Added a generator and additional porta potty to the construction site.
+<img src="https://i.imgur.com/zN6BbRZ.jpg" width="400">
+<img src="https://i.imgur.com/mnBnTnX.jpg" width="400">
 
-* Added hedges by the boat near the playground.
-* Extended the garage shack next to the ladder for spawns.
-<img src="https://i.imgur.com/zZq293z.jpeg" width="400">
+* Added 2 AC units to the warehouse roof by the 2 silos for spawns.
+<img src="https://i.imgur.com/Xs1rB4h.jpg" width="400">
 
-* Added a fence to the house by the playground, near the alarm cars.
-* Added some plywood, boxes, and breakable planks to the upper floor of the burned building by the playground.
-<img src="https://i.imgur.com/FwzUfTC.jpeg" width="400">
+* Added some metal plates on the elevator shaft to block infected scratching players from behind.
 
-* Added some additional fences behind the treehouse.
-<img src="https://i.imgur.com/kaRcidY.jpeg" width="400">
-
-> **Developer Note:** Players that jump over the fence from the treehouse still have to go around to the usual area instead safely making it to the open.
-* Extended the green fence by the garage sale.
-<img src="https://i.imgur.com/vsdyio8.jpg" width="400">
-
-* Added a chimney on the garage sale house.
-* Added a log pile by the blue SUV.
-* Extended the white fence by the blue SUV.
-* Added a pickup truck by the sugarmill saferoom.
-* Added some boxes in the boat garage by the sugarmill saferoom.
-<img src="https://i.imgur.com/QSJYJwF.jpg" width="400">
-
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
+* Added railings in the elevator, allowing survivors to stand on them.
 
 ### Map Sounds
 
 ### Particles and Visual Effects
 
 ### Clips
-* Fixed issues with hittable physics near the generator by the burger tank.
-* Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
+* Removed Valve's clips in the grinder area that prevented players from jumping in some places.
 
 ### Triggers
 
 ### Ladders
-* Added an infected ladder to prevent players getting perma-stuck in the green dumpster by the burger tank.
-* Added an infected ladder to get on the taller building by the burger tank from behind the fences near the docks.
-<img src="https://i.imgur.com/ddJaIKj.jpeg" width="400">
+* Added an infected ladder to climb on to the pipe at the ramp drop return point.
+<img src="https://i.imgur.com/7u1k2xt.jpeg" width="400">
 
-* Added an infected ladder to get on the awning by the playground saferoom.
-* Added an infected ladder to get on the playground saferoom by the crashed cars.
-* Added an infected ladder to get on the back of the boat garage building, by the sugarmill saferoom.
-<img src="https://i.imgur.com/4kiLBi8.jpeg" width="400">
+* Added an infected ladder to climb up at the ramp drop.
+<img src="https://i.imgur.com/UPc3iut.jpeg" width="400">
 
-* Replaced the ladders on the green dumpster with more reliable ones.
+* Added an infected ladder to get on the gas station roof without jumping over some props.
+* Added a survivor ladder at the back of the gas station.
+<img src="https://i.imgur.com/iBWJ2t2.jpg" width="400">
 
-### Playground Route Rework
-* Added hedges by the alarm car side, preventing players from quickly cutting through the playground.
-<img src="https://i.imgur.com/OrmLX6j.jpeg" width="400">
+> **Developer Note:** With pre-elevator tanks on map 3 enabled again, this gives survivors a new way to fight the tank. This should help when dealing with rock tanks, as survivors now have the option to take the high ground and not completely corner themselves in the area behind the gas station.
 
-* Blocked going through the front door into the tall house by the playground.
-<img src="https://i.imgur.com/a4Bm48C.jpg" width="400">
+<hr>
 
-* Added fences to block both of the paths around the tall house.
-* Added an SUV to jump over the new fence closest to the playground.
-<img src="https://i.imgur.com/0D3cZtn.jpg" width="400">
-<img src="https://i.imgur.com/bFRrxH4.jpg" width="400">
-
-> **Developer Note:** This is **not** a one way drop, survivors can jump over the SUV, then go into the house and up the stairs to get to the balcony and back to the playground.
-* Added an SMG spawn in the tall house, by the blocked door.
-* Removed the 2 doors by the balcony in the tall house that can get in the way when trying to drop.
-* Added infected ladders to the new hedges and fences.
+### Spit Block
+* Spit does not deal damage in the elevator.
