@@ -1,0 +1,1 @@
+[Server Installation Guide (Next) ->](https://github.com/larrybrains/larrymodmapwiki/wiki/Server-Installation-Guide)
