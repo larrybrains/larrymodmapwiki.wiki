@@ -28,19 +28,17 @@
 ### Director & Event Modification
 * Every alarm car is active.
 
-### Saferoom Items
+### Map Items
 * The guns outside the burger tank are single pickup only, and always a pump shotgun and unsilenced uzi.
 * Added a single pickup magnum outside the burger tank.
 * The guns in the burger tank are always a chrome shotgun and silenced uzi.
-
-### Map Items
 * Removed health cabinets from the map.
-* Removed the hunting rifle spawn in the treehouse.
 * The guns in the house by the sugarmill saferoom will always spawn a shotgun and SMG.
 * Removed inaccessible item spawns from the playground saferoom.
 
 ### Ammo Piles
 * Added an ammo pile on the table by the playground.
+* Added an ammo pile on porch by the raised up house at the end of the street.
 * Added an ammo pile on the tarp covered boxes by the garage sale / treehouse.
 
 ### Hittables
@@ -73,6 +71,7 @@
 * Added plywood by the ladder on the collapsed fence to fix visibility issues at certain angles.
 * Added windows to all vehicles without any windows.
 * Added clipping on the pickup truck by the ladder by the playground to stop players getting stuck.
+* Blocked LOS under the fence by the ladder before the playground.
 * Added clipping on the balcony by the playground.
 * Added clipping to the blue SUV by the garage sale to stop players getting stuck and make it easier to jump onto.
 * Added clipping on the green dumpster by the sugarmill saferoom.
@@ -100,18 +99,18 @@
 * Added a log pile by the blue SUV.
 * Extended the white fence by the blue SUV.
 * Added a pickup truck by the sugarmill saferoom.
-* Added some boxes in the boat garage by the sugarmill saferoom.
-<img src="https://i.imgur.com/QSJYJwF.jpg" width="400">
+* Added 2 washes boxes by the house by the sugarmill saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
 ### Particles and Visual Effects
 
 ### Clips
-* Fixed issues with hittable physics near the generator by the burger tank.
+* Replaced angled clips on the generator by the burger tank that cause issues with hittables.
 * Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
+* Replaced and improved Valve's commentary blockers on trees and shrubs.
 
 ### Triggers
 
