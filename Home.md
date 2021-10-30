@@ -2,15 +2,15 @@
 
 # [Map Changes](https://github.com/larrybrains/larrymodmapwiki/wiki/Map-Changes)
 
-### **[Releases](https://github.com/larrybrains/larrymodmapwiki/releases)** / **[Changelog](https://github.com/larrybrains/larrymodmapwiki/blob/master/CHANGELOG.md)**
+### **[Releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** / **[Changelog](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**
 
 On this wiki you will find comprehensive documentation on everything relating to the stripper rework project, including complete changelogs, contribution guides, and design guidelines.
 
-The sidebar has links to the complete changelogs for every map, you can also find per-version changelogs in the **[releases](https://github.com/larrybrains/larrymodmapwiki/releases)** section, and in the **[changelog file](https://github.com/larrybrains/larrymodmapwiki/blob/master/CHANGELOG.md)**.
+The sidebar has links to the complete changelogs for every map, you can also find per-version changelogs in the **[releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** section, and in the **[changelog file](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**.
 
 Click the `Pages` dropdown above the sidebar to access any page on the wiki.
 
-If you notice any problems with the documentation raise an **[issue](https://github.com/larrybrains/larrymodmapwiki/issues)**.
+If you notice any problems with the documentation raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)**.
 
 More information on general L4D2 mapping can be found on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)**. Comprehensive and reliable information on every aspect of the Source engine, L4D2, and mapping can be found here.
 ### Useful Valve Developer Wiki Pages
