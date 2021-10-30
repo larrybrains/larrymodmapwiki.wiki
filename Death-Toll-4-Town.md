@@ -34,8 +34,6 @@
     * If the horde resumes during tank due to progression, it will spawn **10** common every **10** seconds, instead of the full amount the event normally spawns.
     * Chat prints have been added to inform players of these states.
 
-### Saferoom Items
-
 ### Map Items
 * Removed pill spawns by the end saferoom.
 
@@ -64,6 +62,11 @@
 ### Nuisance & Quality of Life Changes
 * Added clipping on sleeping bags in saferoom.
 * Added clipping on steps outside the church.
+* Blocked LOS under the buses by the church.
+* Blocked LOS under the humvees by the church.
+* Blocked LOS under the truck by the church.
+* Blocked LOS under the news van by the church.
+* Blocked LOS under the buses by the florist.
 * Added clipping on car stoppers after the florist shop.
 * Added clipping on red truck after the florist shop.
 * Added clipping on delivery van added by TLS to fix collsion issues.
@@ -71,6 +74,7 @@
 * Added the florist shop sign to the delivery van added by TLS.
 * Removed trash can in the middle of the street before the florist.
 * Removed garbage can in the parking lot before the offices.
+* Blocked LOS under the news van by the event.
 * Added clipping for infected on pavement tiles on event street.
 * Added clipping on shelving unit on the event street.
 
@@ -81,8 +85,8 @@
 * Added a delivery van on street after florist shop.
 <img src="https://i.imgur.com/JqPZaOe.jpeg" width="400">
 
-* Added a cement truck in the parking lot before the offices.
-<img src="https://i.imgur.com/ayMCPsG.jpeg" width="400">
+* Added an ambulance in the parking lot before the offices.
+<img src="https://i.imgur.com/G03UGkY.jpeg" width="400">
 
 * Added boxes on street before the event.
 <img src="https://i.imgur.com/UjIGLum.jpeg" width="400">
@@ -91,7 +95,7 @@
 * Added an additional tree on street before the event.
 <img src="https://i.imgur.com/o4Mw7tH.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
