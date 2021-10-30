@@ -9,18 +9,18 @@
 
 ### Distance Points
 **Vanilla:** 400  
-**Zonemod 1.9.X:** 400  
-**Rework:** 400  
+**larrymod 2.X:** 400  
+**larrymod 3.0:** 400  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
@@ -31,16 +31,12 @@
 
 ### Ammo Piles
 * Made the ammo pile by the humvee always spawn.
-* Replaced the hunting rifle on the bridge with an ammo pile.
 * Added an ammo pile in lower motel room before the one way drop.
 * Added an ammo pile on the patch of dry land opposite the one way drop.
 * Added an ammo pile by the outhouse after the one way drop.
     * The item spawns on and after the drop will not spawn extra ammo piles.
 
 ### Hittables
-* Added a hittable dumpster outside the saferoom.
-<img src="https://i.imgur.com/gLuqkCo.jpeg" width="400">
-
 * Added an alarm car on the highway before the one way drop.
 <img src="https://i.imgur.com/cyryyka.jpg" width="400">
 
