@@ -1,3 +1,6 @@
+### Witch Ban Ranges
+* witches can only spawn from 50% to 85% distance of each map
+
 ### Entity Type Fixes
 * Converted all `prop_physics_multiplayer` entities to `prop_physics` entities.
     * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
