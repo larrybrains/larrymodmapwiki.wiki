@@ -2,7 +2,7 @@
 
 # [Map Changes](https://github.com/larrybrains/larrymodmapwiki/wiki/Map-Changes)
 
-On this wiki you will find comprehensive documentation on everything relating to larrymod map changes. This wiki is adapted from the **[L4D2 Competitive Stripper Rework wiki!](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** by Derpduck.
+On this wiki you will find comprehensive documentation on everything relating to larrymod map changes. This wiki is adapted from the **[L4D2 Competitive Stripper Rework wiki!](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** by **[Derpduck](https://github.com/Derpduck)**.
 
 The sidebar has links to the complete changelogs for every map, you can also find per-version changelogs in the **[larrymod steam group](https://steamcommunity.com/groups/larrysl4d2realism)**.
 
