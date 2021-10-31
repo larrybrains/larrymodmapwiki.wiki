@@ -9,25 +9,24 @@
 
 ### Distance Points
 **Vanilla:** 800  
-**Zonemod 1.9.X:** 800  
-**Rework:** 800  
+**larrymod 2.X:** 800  
+**larrymod 3.0:** 800  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* The saferoom will now always spawn a shotgun and SMG.
 
 ### Ammo Piles
 * Added an ammo pile by the cloth covered boxes in front of the stage.
@@ -36,8 +35,6 @@
 > **Developer Note:** This should help improve the viability of holding out on the stage by making it less dangerous to get ammo.
 
 ### Hittables
-* Moved the forklift by the scaffolding behind the fence to make it harder to get into the saferoom area.
-<img src="https://i.imgur.com/j0D5JW8.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the tents in the pre-finale area.
@@ -76,11 +73,8 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Removed the concert firework sounds.
-* Removed the rescue helicopter sounds.
 
 ### Particles and Visual Effects
-* Fireworks during the 2nd tank only fire once before stopping.
 
 ### Clips
 * Removed some infected clips added by the Last Stand update:
