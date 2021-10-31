@@ -9,18 +9,18 @@
 
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.X:** 500  
-**Rework:** 500  
+**larrymod 2.X:** 500  
+**larrymod 3.0:** 500  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
-**Vanilla:** Infinite  
-**Zonemod 1.9.X:** 150  
-**Rework:** 150  
+**Vanilla:** Infinite
+**larrymod 2.X:** Infinite
+**larrymod 3.0:** Infinite
 
 <hr>
 
@@ -34,11 +34,8 @@
 * Removed pills that spawn in an inaccessible room.
 
 ### Ammo Piles
-* Added an ammo pile by the game hut after the bumper cars.
-<img src="https://i.imgur.com/g3rpAhb.jpg" width="400">
+* Added an ammo pile in the middle of the bumber cars
 
-* Added an ammo pile on the picnic tables outside the barn.
-<img src="https://i.imgur.com/NeIJSaO.jpeg" width="400">
 
 ### Hittables
 * Removed one of the bumper cars from the saferoom.
@@ -82,8 +79,6 @@
 * Blocked players from getting stuck on the event button roof.
 
 ### Nuisance & Quality of Life Changes
-* Disabled the Strongman event.
-* Disabled the 'Stache Wacker event.
 * Porta potty doors can now be broken before the door has been opened.
 * Removed one of the windows on the building before the barn.
 <img src="https://i.imgur.com/xnDSDkS.jpeg" width="400">
@@ -112,14 +107,11 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Stopped the Moustachio dialogue from playing more than once.
-* Stopped the 'Stache Wacker sounds from continuously playing.
 
 ### Particles and Visual Effects
-* Removed the helicopter event after exiting the bumper cars building.
 
 ### Clips
-* Removed some infected clips added by the Last Stand update: 
+* Removed some infected clips added by the Last Stand update:
     * Removed a clip behind a fence at the end of the event.
 
 ### Triggers
@@ -144,10 +136,9 @@
 <img src="https://i.imgur.com/UiOlzoN.jpeg" width="400">
 
 > **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.<br>
-With the addition of the route change at the start and the 2 new bumper cars, running back to the saferoom will be a risky choice regardless.
 
-### Starting Route Change
-* A fence now blocks the direct path through the tents to reach the bumper cars area, survivors must now go around and through the gazebo area.
+### New Starting Dynamic Route
+* If the Alternate route is chozen, a fence now blocks the direct path through the tents to reach the bumper cars area, survivors must now go around and through the gazebo area.
 * Added 3 new ladders around the fence for infected to get around the blocked route.
 <img src="https://i.imgur.com/QO7ThDZ.jpeg" width="400">
 
