@@ -8,13 +8,13 @@
 
 ### Distance Points
 **Vanilla:** 500 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 500 <br>
+**larrymod 2.X:** 500 <br>
+**larrymod 3.0:** 500 <br>
 
 ### Tank Ban Range
 **Vanilla:** 0% - 60% <br>
-**Zonemod 1.9.X:** 45% - 60% <br>
-**Rework:** 45% - 62% <br>
+**larrymod 2.X:** 45% - 60% <br>
+**larrymod 3.0:** 45% - 62% <br>
 <img src="https://i.imgur.com/Q3URFxa.jpeg" width="400">
 <img src="https://i.imgur.com/eQxNptM.jpeg" width="400">
 * Ban range starts by the van in the town, and ends shortly after stepping off the ferry.
@@ -22,8 +22,8 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 <hr>
 
@@ -69,8 +69,6 @@
 
 ### Nuisance & Quality of Life Changes
 * Blocked LOS under _**40**_ floating trees.
-* Disabled the jukebox to prevent trolling.
-* Removed floating / fallen over oil barrels.
 * Added a bridge to the ferry while survivors are crossing the river for ghost infected that spawn on the survivors.
 * Clipped between 2 trees by the ferry exit to allow players to pass between them without jumping.
 <img src="https://i.imgur.com/CJZQQVN.jpeg" width="400">
