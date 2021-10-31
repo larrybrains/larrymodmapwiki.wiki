@@ -14,7 +14,7 @@
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**larrymod 2.X:** 56% - 100%  
+**larrymod 2.X:** 55% - 100%  
 **larrymod 3.0:** 56% - 100%  
 * Ban range starts just before going under the first section of the coaster, and lasts for the rest of the map.
 <img src="https://i.imgur.com/b1yw3Sb.jpeg" width="400">
