@@ -8,27 +8,24 @@
 
 ### Distance Points
 **Vanilla:** 700 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 600 <br>
+**larrymod 2.X:** 500 <br>
+**larrymod 3.0:** 500 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* Made weapon spawns in the house at the end of the boardwalk always be a shotgun and SMG.
-* Made the gun by the lantern before the event always spawn and adjusted positioning.
-* Made weapon spawns in the shack after the event always be a shotgun and SMG.
 
 ### Ammo Piles
 * Made the ammo pile in the main house at the boardwalk always spawn.
