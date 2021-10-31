@@ -9,37 +9,32 @@
 
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.X:** 600  
-**Rework:** 600  
+**larrymod 2.X:** 600  
+**larrymod 3.0:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 56% - 100%  
-**Rework:** 56% - 100%  
+**larrymod 2.X:** 56% - 100%  
+**larrymod 3.0:** 56% - 100%  
 * Ban range starts just before going under the first section of the coaster, and lasts for the rest of the map.
 <img src="https://i.imgur.com/b1yw3Sb.jpeg" width="400">
 
 ### Event Horde Limit
 **Vanilla:** Infinite<br>
-**Zonemod 1.9.X:** 300  
-**Rework:** Infinite<br>
+**larrymod 2.X:** Infinite<br>
+**larrymod 3.0:** Infinite<br>
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* Made the weapons by the tunnel of love exit always spawn a shotgun and SMG.
 * Added a fireaxe behind the fence at the start of the coaster.
 * Added a potential pill spawn by the ladder in the middle of the coaster.
 * Added a potential pill spawn by the ammo pile after the one way drop on the coaster.
 > **Developer Note:** The way these were spawned in configs previously may have been causing more pills to spawn than intended. Now, they should be spawned naturally by the director.
 
 ### Ammo Piles
-* Added an ammo pile by the 2nd tunnel of love painting, just after the first corner.
-<img src="https://i.imgur.com/dsD8mUp.jpeg" width="400">
-
-* Made the ammo pile in the pill cabinet room always spawn.
 * Fixed the position of the ammo pile after the one way drop on the coaster as it was too far in the floor.
 
 ### Hittables
@@ -90,9 +85,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Event alarm fades out after a few seconds.
-* Sounds from the coaster cars moving are silenced after reaching the top of the first ramp.
-> **Developer Note:** This is done to ensure that all players are aware of the coaster starting from the sound cue.
 
 ### Particles and Visual Effects
 
