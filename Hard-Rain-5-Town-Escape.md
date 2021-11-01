@@ -9,18 +9,18 @@
 
 ### Distance Points
 **Vanilla:** 800  
-**Zonemod 1.9.X:** 400  
-**Rework:** 700  
+**larrymod 2.X:** 600
+**larrymod 3.0:** 700
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
@@ -29,7 +29,6 @@
     * The tank is spawned by the docks, giving the survivors some time to prepare but not allowing them to rush to burger tank.
 <img src="https://i.imgur.com/1Y9hekg.jpeg" width="400">
 
-* Every alarm car is active.
 
 ### Map Items
 * Added a single pickup magnum outside the burger tank.
