@@ -9,21 +9,21 @@
 
 ### Distance Points
 **Vanilla:** 500  
-**Zonemod 1.9.X:** 500  
-**Rework:** 600  
+**larrymod 2.X:** 600
+**larrymod 3.0:** 600
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 80% - 100%  
-**Rework:** 80% - 100%  
+**larrymod 2.X:** 80% - 100%  
+**larrymod 3.0:** 80% - 100%  
 <img src="https://i.imgur.com/E7OOE1v.jpeg" width="400">
 
 * Ban range starts at the top of the stairs leading to the elevator, and lasts for the rest of the map.
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
@@ -37,8 +37,6 @@
     * In the ducatel building by the construction site, and one under the map.
 
 ### Ammo Piles
-* Added an ammo pile in the trailer at the start of the mill.
-* Added an ammo pile in the locker room.
 * Added an ammo pile in the shack by the elevator.
 
 ### Hittables
@@ -71,7 +69,6 @@
 * Added clipping to floating tree in construction site to stop players getting stuck.
 * Added clipping to various debris piles throughout the map to stop players getting stuck.
 * Added clipping to floating tree by the collapsed silos to stop players getting stuck.
-* Added clipping to the door on the small shack by the ramp.
 * Added clipping to return point by the ramp drop near the grinder area to stop players getting stuck.
 * Improved clipping in grinder area, removed Valve's clipping that prevented survivors from jumping in some places.
 * Added additional wire spools by the 2 silos, to indicate a badly placed clip brush that could block players.
@@ -95,7 +92,6 @@
 * Added some metal plates on the elevator shaft to block infected scratching players from behind.
 
 ### Ladder / Elevator Attack Nerf
-* Added railings in the elevator, allowing survivors to stand on them.
 
 ### Map Sounds
 
