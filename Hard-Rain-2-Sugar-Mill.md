@@ -9,7 +9,7 @@
 
 ### Distance Points
 **Vanilla:** 500  
-**larrymod 2.X:** 600
+**larrymod 2.X:** 600<br>
 **larrymod 3.0:** 600
 
 ### Tank Ban Range
