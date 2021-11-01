@@ -86,7 +86,6 @@
 <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
 ### Ladder / Elevator Attack Nerf
-* Solidified railings in the elevator, allowing players to stand on them.
 
 ### Map Sounds
 * Reduced the volumne of the chopper sound effect during the intro.
