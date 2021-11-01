@@ -9,19 +9,19 @@
 
 ### Distance Points
 **Vanilla:** 400  
-**Zonemod 1.9.X:** 400  
-**Rework:** 400  
+**larrymod 2.X:** 400  
+**larrymod 3.0:** 400  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** 0% - 20%
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** 0% - 20%
 * Ban range ends when survivors exit the burger tank.  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
@@ -71,7 +71,6 @@
 * Added plywood by the ladder on the collapsed fence to fix visibility issues at certain angles.
 * Added windows to all vehicles without any windows.
 * Added clipping on the pickup truck by the ladder by the playground to stop players getting stuck.
-* Blocked LOS under the fence by the ladder before the playground.
 * Added clipping on the balcony by the playground.
 * Added clipping to the blue SUV by the garage sale to stop players getting stuck and make it easier to jump onto.
 * Added clipping on the green dumpster by the sugarmill saferoom.
