@@ -29,17 +29,12 @@
 * Every alarm car is active.
 
 ### Map Items
-* The guns outside the burger tank are single pickup only, and always a pump shotgun and unsilenced uzi.
 * Added a single pickup magnum outside the burger tank.
-* The guns in the burger tank are always a chrome shotgun and silenced uzi.
-* Removed health cabinets from the map.
-* The guns in the house by the sugarmill saferoom will always spawn a shotgun and SMG.
 * Removed inaccessible item spawns from the playground saferoom.
 
 ### Ammo Piles
 * Added an ammo pile on the table by the playground.
 * Added an ammo pile on porch by the raised up house at the end of the street.
-* Added an ammo pile on the tarp covered boxes by the garage sale / treehouse.
 
 ### Hittables
 
