@@ -9,18 +9,18 @@
 
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.X:** 400  
-**Rework:** 400  
+**larrymod 2.X:** 500  
+**larrymod 3.0:** 400  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
@@ -28,8 +28,6 @@
 * Every alarm car is active.
 
 ### Map Items
-* Removed health cabinets from the map.
-* The guns in the house by the sugarmill saferoom will always spawn a shotgun and SMG.
 * Removed inaccessible item spawns from the burger tank area.
 
 ### Ammo Piles
@@ -60,7 +58,6 @@
 
 ### Nuisance & Quality of Life Changes
 * Added windows to all vehicles without any windows.
-* Blocked LOS under the fence by the ladder before the playground.
 * Added clipping on the balcony by the playground.
 * Added clipping to the blue SUV by the garage sale to stop players getting stuck and make it easier to jump onto.
 * Added clipping on the green dumpster by the sugarmill saferoom.
@@ -85,7 +82,8 @@
 * Added a log pile by the blue SUV.
 * Extended the white fence by the blue SUV.
 * Added a pickup truck by the sugarmill saferoom.
-* Added 2 washes boxes by the house by the sugarmill saferoom.
+* Added some boxes in the boat garage by the sugarmill saferoom.
+<img src="https://i.imgur.com/JXdCgKg.jpg" width="400">
 
 ### Ladder / Elevator Attack Nerf
 
