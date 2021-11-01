@@ -9,13 +9,13 @@
 
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.X:** 500  
-**Rework:** 500  
+**larrymod 2.X:** 700  
+**larrymod 3.0:** 500  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 20% - 35%  
-**Rework:** 30% - 36%  
+**larrymod 2.X:** 20% - 35%  
+**larrymod 3.0:** 30% - 36%  
 <img src="https://i.imgur.com/xIlV5s0.jpeg" width="400">
 <img src="https://i.imgur.com/niUQzDl.jpeg" width="400">
 
@@ -24,23 +24,18 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
 ### Director & Event Modification
-* Fix multiple unwanted witches from being spawned.
 
 ### Map Items
-* Removed health cabinets from the map.
-* Forced each weapon spawn group to always have a shotgun and SMG.
 * Removed some useless / unreachable item spawns.
     * In the ducatel building by the construction site, and one under the map.
 
 ### Ammo Piles
-* Added an ammo pile in the trailer at the start of the mill.
-* Added an ammo pile in the locker room.
 * Added an ammo pile in the shack by the elevator.
 
 ### Hittables
@@ -73,7 +68,6 @@
 * Added clipping to floating tree in construction site to stop players getting stuck.
 * Added clipping to various debris piles throughout the map to stop players getting stuck.
 * Added clipping to floating tree by the collapsed silos to stop players getting stuck.
-* Added clipping to the door on the small shack by the ramp.
 * Added clipping to return point by the ramp drop near the grinder area to stop players getting stuck.
 * Improved clipping in grinder area, removed Valve's clipping that prevented survivors from jumping in some places.
 * Added additional wire spools by the 2 silos, to indicate a badly placed clip brush that could block players.
@@ -97,12 +91,10 @@
 * Added some metal plates on the elevator shaft to block infected scratching players from behind.
 
 ### Ladder / Elevator Attack Nerf
-* Added railings in the elevator, allowing survivors to stand on them.
 
 ### Map Sounds
 
 ### Particles and Visual Effects
-* Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
 
 ### Clips
 * Removed Valve's clips in the grinder area that prevented players from jumping in some places.
