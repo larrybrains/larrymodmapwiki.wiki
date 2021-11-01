@@ -49,7 +49,6 @@
 ### Props
 
 ### Ladder / Elevator Attack Nerf
-* Added railings in the elevator, allowing survivors to stand on them.
 
 ### Map Sounds
 
