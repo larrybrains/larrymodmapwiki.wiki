@@ -9,26 +9,25 @@
 
 ### Distance Points
 **Vanilla:** 400  
-**Zonemod 1.9.X:** 300  
-**Rework:** 300  
+**larrymod 2.X:** 300  
+**larrymod 3.0:** 300  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 0% - 38%  
-**Rework:** 0% - 38%  
+**larrymod 2.X:** 0% - 38%  
+**larrymod 3.0:** 0% - 38%  
 * Ban range starts from the saferoom and ends as survivors reach the waterfront market sign near the start.
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* The room near the start will always have a shotgun and SMG.
 
 ### Ammo Piles
 
@@ -75,14 +74,12 @@
 ### Map Sounds
 
 ### Particles and Visual Effects
-* Removed the F18 flyby at the start of the map.
 
 ### Clips
 * Remove the clips around the saferoom that blocked survivors from going into the water.
 * Fixed a clip by the end saferoom that blocked infected from getting over the roof, it now only blocks survivors.
 
 ### Triggers
-* Disabled the jukebox to prevent trolling.
 
 ### Ladders
 * Adjusted the position of a ladder outside of saferoom on the right, to prevent getting stuck on the garage door as players climbed.
