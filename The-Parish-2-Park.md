@@ -9,21 +9,21 @@
 
 ### Distance Points
 **Vanilla:** 500  
-**Zonemod 1.9.X:** 500  
-**Rework:** 500  
+**larrymod 2.X:** 500  
+**larrymod 3.0:** 500  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 49% - 54%  
-**Rework:** 49% - 54%  
+**larrymod 2.X:** 49% - 54%  
+**larrymod 3.0:** 49% - 54%  
 * Ban range starts just before the CEDA trailer, and ends just after the CEDA trailer near the first corner.
 
 > **Developer Note:** This is to prevent unfair situations where one team needs to start the event to spawn tank and the other team doesn't.
 
 ### Event Horde Limit
 **Vanilla:** Infinite<br>
-**Zonemod 1.9.X:** 240  
-**Rework:** Infinite<br>
+**larrymod 2.X:** Infinite  
+**larrymod 3.0:** Infinite<br>
 
 <hr>
 
@@ -36,15 +36,6 @@
 * Limited maximum queued horde during event to stop excessive amounts of horde spawning after the event is stopped.
 
 ### Map Items
-* Made the weapon spawns in the saferoom always be a shotgun and SMG.
-* Remove pill spawns by the humvee outside saferoom.
-* Removed pill spawn behind porta potties outside the saferoom.
-* Made the weapon spawns in the park consistent:
-    * The gazebo on the left will always have an SMG.
-    * The restrooms on the right will always have a shotgun.
-    * The middle of the park will always have a shotgun and SMG.
-* Fixed weapons on the table at the event disappearing on the first round only.
-* Made the weapons on the table at the event always be a shotgun and SMG.
 * Removed a useless pill spawn at the very end of the map
 
 ### Ammo Piles
@@ -52,8 +43,7 @@
 * Added an ammo pile inside the CEDA trailer.
 
 ### Hittables
-* Made the car outside saferoom unhittable.
-    * Blocked LOS under the car.
+
 
 ### Exploits Blocked
 * Blocked survivors from standing on the fences outside the saferoom.
@@ -161,7 +151,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
