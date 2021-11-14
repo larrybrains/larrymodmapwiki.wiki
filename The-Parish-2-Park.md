@@ -40,6 +40,9 @@
     * Chat prints have been added to inform players of these states.
 * Limited maximum queued horde during event to stop excessive amounts of horde spawning after the event is stopped.
 
+### Dynamic Pathing
+* If alternate route is selected, survivors will be forced through the center of the park in order to reach the gazebo or washrooms
+
 ### Map Items
 * Removed a useless pill spawn at the very end of the map
 
