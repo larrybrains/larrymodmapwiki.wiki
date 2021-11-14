@@ -86,7 +86,7 @@
 * Extended the green fence after the trailer drop.
 <img src="https://i.imgur.com/Z6Gu8SR.jpg" width="400">
 
-* Added plywood to the first burned down building by the trailer drop.
+* Added plywood and additional props (oven, fridge) to the first burned down building by the trailer drop.
 <img src="https://i.imgur.com/NAACSIl.jpeg" width="400">
 
 * Added a fridge to the second burned down building by the trailer drop.
