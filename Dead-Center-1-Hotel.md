@@ -24,12 +24,19 @@
 **Vanilla:** N/A <br>
 **larrymod:** N/A <br>
 
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
+
 <hr>
 
 ### Director & Event Modification
 * The survivors must now call the elevator up to them, starting a panic event!
     * Press the glowing elevator call button to start the event.
     * The event lasts about 30 seconds from pressing the button to the doors opening
+
+### Dynamic Pathing
 
 ### Map Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
