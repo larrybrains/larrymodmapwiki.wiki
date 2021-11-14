@@ -7,31 +7,38 @@
 
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.X:** 800  
-**Rework:** 800  
+**larrymod 2.X:** 800  
+**larrymod 3.0:** 800  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** 74% - 100%  
+**larrymod 2.X:** 74% - 100%  
+**larrymod 3.0:** 74% - 100%  
 <img src="https://i.imgur.com/m2aEtW6.jpg" width="400">
 * Ban range starts as survivors approach the first gate for the event, and lasts for the rest of the map
 > **Developer Note:** This prevents the issue where very late tanks do not spawn on this map, and ensures survivors are never forced to start the event and drop to fight the tank, as well as generally reducing the chance of a tank in the sewers.
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
-**Zonemod 1.9.X:** 150  
-**Rework:** Infinite
+**larrymod 2.X:** 150  
+**larrymod 3.0:** Infinite
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
-* Added obscured spawns around the back area of the room where survivors first drop into the sewers, allowing SI and hordes to spawn without blocking LOS as long as survivors are far away enough.
+* Added obscured spawns around the back area of the room where survivors first drop into the sewers, allowing SI and hordes to spawn without blocking LOS as long as survivors are far enough away.
 <img src="https://i.imgur.com/pVwsXOO.jpg" width="400">
 
 > **Developer Note:** Obscured spawns are in blue, regular spawns are represented by the green areas. This should help with tank fights in this room, and make landing boomers spawn horde much closer to the survivors.
 
 * The event will now stop once survivors reach the stairs by the saferoom.
+
+### Dynamic Pathing
 
 ### Map Items
 * Removed some useless pill spawns near the beginning and end of the map.
@@ -55,7 +62,6 @@
 * Blocked survivors from standing on the food cart outside the jazz club.
 * Blocked survivors from standing on the electrical box outside the jazz club.
 * Blocked survivors from getting behind the pipes in the corner at the start of the jazz club underground.
-* Prevented players from being able to block the gates in the sewer from opening.
 
 ### Out of Bounds
 * Blocked survivors from getting stuck out of bounds behind an alley near the saferoom.
@@ -64,7 +70,6 @@
 * Removed some barrels that caused a perma-stuck spot in the jazz club underground.
 
 ### Nuisance & Quality of Life Changes
-* Disabled the jukebox to prevent trolling.
 * Fixed LOS issues on the jukebox.
 * Added collision to the right end of the jazz club awning.
 * Removed a set of elevator doors after the jazz club to open up a room for spawns.
@@ -118,7 +123,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Both event alarms fade out after a few seconds.
 
 ### Particles and Visual Effects
 
