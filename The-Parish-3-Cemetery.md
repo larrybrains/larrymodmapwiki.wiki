@@ -29,8 +29,8 @@
 
 ### Dynamic Pathing
 **Vanilla:** N/A  
-**larrymod 2.X:** Yes 
-**larrymod 3.0:** Yes  
+**larrymod 2.X:** Yes<br>
+**larrymod 3.0:** Yes<br>
 
 <hr>
 
