@@ -7,22 +7,29 @@
 
 ### Distance Points
 **Vanilla:** 500  
-**Zonemod 1.9.X:** 500  
-**Rework:** 500  
+**larrymod 2.X:** 500  
+**larrymod 3.0:** 500  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 * Added a pistol spawn on the counter in the bar.
@@ -71,7 +78,6 @@
 * Clipped the pavement at the back of the saferoom to stop players from getting stuck.
 * Clipped the store entrances to stop players from getting stuck on the steps.
 * Added missing glass to vehicles.
-* Disabled the radio button in the wedding area to prevent trolling.
 
 ### Props
 * Added a van at the ramp by the apartments.
@@ -85,7 +91,6 @@
 ### Map Sounds
 
 ### Particles and Visual Effects
-* Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
 
 ### Clips
 * Removed some infected clips added by the Last Stand update:
