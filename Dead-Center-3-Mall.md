@@ -24,10 +24,14 @@
 **larrymod 2.X:** Infinite<br>
 **larrymod 3.0:** Infinite<br>
 
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** Yes<br>
+**larrymod 3.0:** Yes<br>
+
 <hr>
 
 ### Director & Event Modification
-* Dynamic pathing sets the path that survivors will take with the options of the lower path or going through the Just For Kidz store.
 * Tank path opened up next to Just For Kidz store so tanks do not have to go through the vent above the store.
 * Modified escalator spawns:
     * The two lower escalators at the event always spawn.
@@ -35,6 +39,9 @@
     * The lower escalator that faces towards the end saferoom always spawns.
     * The standard versus escalator for the upper floor by the end saferoom always spawns.
     * The lower escalator near the end saferoom that faces towards the saferoom always spawns.
+
+### Dynamic Pathing
+* Dynamic pathing sets the path that survivors will take with the options of the lower path or going through the Just For Kidz store.
 
 ### Map Items
 * Removed an impossible to reach item spawn at the start of the map.
