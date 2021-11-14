@@ -21,6 +21,11 @@
 **larrymod 2.X:** N/A  
 **larrymod 3.0:** N/A  
 
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
+
 <hr>
 
 ### Director & Event Modification
