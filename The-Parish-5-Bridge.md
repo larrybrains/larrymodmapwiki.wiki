@@ -22,9 +22,16 @@
 **Zonemod 1.9.X:** N/A  
 **Rework:** N/A  
 
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
+
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 * Made the weapons in the saferoom always have a shotgun and SMG.
