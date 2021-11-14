@@ -14,7 +14,7 @@
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**larrymod 2.X:** 49% - 54%  
+**larrymod 2.X:** N/A  
 **larrymod 3.0:** 49% - 54%  
 * Ban range starts just before the CEDA trailer, and ends just after the CEDA trailer near the first corner.
 
