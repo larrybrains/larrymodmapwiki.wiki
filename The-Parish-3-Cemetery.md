@@ -138,8 +138,8 @@
 <img src="https://i.imgur.com/nv4Tbza.jpeg" width="400">
 
 
-### Cemetery Pathing
-* added additional fence to extend the path of the alternate cemetery route
+### Dynamic Pathing
+* added alternate route through the cemetery
 
 <hr>
 
