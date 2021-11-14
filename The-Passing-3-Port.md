@@ -7,22 +7,29 @@
 
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.X:** 700  
-**Rework:** 700  
+**larrymod 2.X:** 700  
+**larrymod 3.0:** 700  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 * Ensured a shotgun and SMG will always spawn in the saferoom.
@@ -41,7 +48,6 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
-* Disabled the jukebox to prevent trolling.
 * Solidified awning on the store.
 
 ### Props
@@ -55,5 +61,6 @@
 ### Clips
 
 ### Triggers
+* removed horde blocker at start of map
 
 ### Ladders
