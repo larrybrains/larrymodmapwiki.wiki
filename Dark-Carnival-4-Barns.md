@@ -22,10 +22,22 @@
 **larrymod 2.X:** Infinite
 **larrymod 3.0:** Infinite
 
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** Yes<br>
+
 <hr>
 
 ### Director & Event Modification
 * The event will now stop once survivors reach the saferoom.
+
+### Dynamic Pathing
+* If the Alternate route is chosen, a fence now blocks the direct path through the tents to reach the bumper cars area, survivors will need to go around and through the gazebo area.
+* Added 3 new ladders around the alternate route fence for infected to get around the blocked route.
+<img src="https://i.imgur.com/QO7ThDZ.jpeg" width="400">
+
+> **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area.
 
 ### Map Items
 * Added a pistol spawn to the saferoom.
@@ -135,12 +147,5 @@
 <img src="https://i.imgur.com/UiOlzoN.jpeg" width="400">
 
 > **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.<br>
-
-### New Starting Dynamic Route
-* If the Alternate route is chozen, a fence now blocks the direct path through the tents to reach the bumper cars area, survivors must now go around and through the gazebo area.
-* Added 3 new ladders around the fence for infected to get around the blocked route.
-<img src="https://i.imgur.com/QO7ThDZ.jpeg" width="400">
-
-> **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area.
 
 <hr>
