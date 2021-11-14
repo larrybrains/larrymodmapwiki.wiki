@@ -9,21 +9,21 @@
 
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.X:** 700  
-**Rework:** 700  
+**larrymod 2.X:** 700  
+**larrymod 3.0:** 700  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 80% - 100%  
-**Rework:** 80% - 100%  
+**larrymod 2.X:** 80% - 100%  
+**larrymod 3.0:** 80% - 100%  
 <img src="https://i.imgur.com/5VQw4M8.jpg" width="400">
 
 * Ban range starts near the entrance of final house on the street, and lasts for the rest of the map.
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Dynamic Pathing
 **Vanilla:** N/A<br>
@@ -85,14 +85,9 @@
 
 ### Map Sounds
 
-### Particles and Visual Effects
-* Removed all of the F18 bombing run events, explosions, and sounds.
-> **Developer Note:** On top of being loud and annoying to hear every single round, even good PCs struggled with performance in areas where these events happen.
-
 ### Clips
 
 ### Triggers
-* Removed all damage triggers from the bombing events.
 
 ### Ladders
 * Added an infected ladder to climb up to the one way drop balcony from the van.
