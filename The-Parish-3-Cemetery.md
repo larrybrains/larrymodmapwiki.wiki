@@ -27,9 +27,17 @@
 **larrymod 2.X:** N/A  
 **larrymod 3.0:** N/A  
 
+### Dynamic Pathing
+**Vanilla:** N/A  
+**larrymod 2.X:** Yes 
+**larrymod 3.0:** Yes  
+
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
+* added alternate route through cemetery
 
 ### Map Items
 * Removed some useless pill spawns at the very end of the map.
@@ -136,10 +144,6 @@
 * Added infected ladders to get over the fences around the sewer drop.
 <img src="https://i.imgur.com/Vy8GlPT.jpg" width="400">
 <img src="https://i.imgur.com/nv4Tbza.jpeg" width="400">
-
-
-### Dynamic Pathing
-* added alternate route through the cemetery
 
 <hr>
 
