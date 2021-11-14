@@ -9,13 +9,13 @@
 
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.X:** 600  
-**Rework:** 600  
+**larrymod 2.X:** 600  
+**larrymod 3.0:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** 50% - 70%  
-**Rework:** 54% - 70%  
+**larrymod 2.X:** 57% - 70%  
+**larrymod 3.0:** 54% - 70%  
 <img src="https://i.imgur.com/jQQfBy3.jpg" width="400">
 <img src="https://i.imgur.com/ve9vB4Z.jpg" width="400">
 
@@ -24,28 +24,17 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
 ### Director & Event Modification
 
 ### Map Items
-* Removed 2 pill spawns outside the saferoom.
-* Removed 1 pill spawn from the dark room under the bus drop, where 2 sets could spawn together.
-* Made the weapon spawns in the first house always be a shotgun and SMG.
-* Made the weapon spawns in the house before the sewer always be a shotgun and SMG.
-* Removed some forced item spawns in the trailer drop house that could override item limits.
-* Removed extra pill spawns on the table in the trailer drop house.
-    * Now only 1 pill can spawn on the table.
 * Removed some useless pill spawns at the very end of the map.
 
 ### Ammo Piles
-* Added an ammo pile in the trailer before the stairs leading to the drop.
-* Ammo pile in the attic before the sewer always spawns.
-* Ammo pile on the table in the room before the sewer always spawns.
-    * Other nearby ammo piles will no longer spawn as they no longer serve a purpose.
 
 ### Hittables
 * Added a hittable car behind the fence outside the saferoom.
@@ -123,24 +112,14 @@
 
 ### Ladder / Elevator Attack Nerf
 * Added a pipe to stand on at the sewer ladder.
-* Added guard railings at the top of the sewer exit ladder.
-<img src="https://i.imgur.com/T266YHI.jpg" width="400">
 
 ### Map Sounds
-* Prevented survivors from saying the same annoying lines every single round:
-    * When leaving saferoom.
-    * When walking up the stairs leading to the bridge.
-    * When triggering the bridge explosion.
 
 ### Particles and Visual Effects
-* Removed F18 bombing run trigger when going through the shack by the street.
-* Removed some of the effects from the bridge bombing.
 
 ### Clips
 
 ### Triggers
-* Removed damage and push triggers from the bridge explosion.
-* Removed damage trigger from the crushed car at the end of the bridge.
 
 ### Ladders
 * Adjusted the ladder at the sewer exit to help prevent players from falling off near the top as it ended too low down.
@@ -160,14 +139,8 @@
 
 
 ### Cemetery Pathing
-* Blocked the alternative path at the start, forcing players to take the earliest corner.
-* Added infected ladders to this crypt.
-<img src="https://i.imgur.com/0Er4eJN.jpg" width="400">
-
-* Blocked the path directly ahead of the first corner, forcing players to take the left path.
-<img src="https://i.imgur.com/S0Ai11M.jpg" width="400">
+* added additional fence to extend the path of the alternate cemetery route
 
 <hr>
 
 ### Spit Block
-* Spit does not deal damage at the drop into the sewer.
