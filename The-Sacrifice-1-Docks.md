@@ -37,6 +37,7 @@
 ### Dynamic Pathing
 
 ### Map Items
+* Decreased the number and density of gas cans that spawn on the map
 
 ### Ammo Piles
 * Added an ammo pile in the brick factory, by the front loader.
