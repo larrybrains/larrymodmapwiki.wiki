@@ -121,3 +121,6 @@
 * Added infected ladders to get on buildings above the subway entrance.
 <img src="https://i.imgur.com/4TuIoGn.jpeg" width="400">
 <img src="https://i.imgur.com/RO1trhB.jpeg" width="400">
+
+* Added infected ladders to climb pipes onto very tall building in alleys
+* Added infected ladder to get over white van in corner of alleys
