@@ -9,22 +9,32 @@
 
 ### Distance Points
 **Vanilla:** 400 <br>
-**Zonemod 1.9.X:** 300 <br>
-**Rework:** 400 <br>
+**larrymod 2.X:** 400 <br>
+**larrymod 3.0:** 400 <br>
 
 ### Tank Ban Range
 **Vanilla:** 0% - 100%<br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** 0% - 80%<br>
+**larrymod 3.0:** 0% - 80%<br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** Yes<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
+* Dynamic pathing sets the path that survivors will take with the options of the original route or an alternate route in which the street leading to the subway is blocked and survivors are forced to go around it through the parking lot.
+<img src="https://i.imgur.com/lRB8Oup.jpeg" width="400">
+<img src="https://i.imgur.com/ZsrcQ1d.jpeg" width="400">
 
 ### Map Items
 * Added spawns for both T1 guns to the pill cabinet room.
@@ -60,12 +70,8 @@
 * Added clipping on debris behind barricade after the apartment.
 * Made the signs in the discount store non-solid.
 * Fixed LOS issues on parking lot fences.
-* Removed some doors in the office building.
 
 ### Props
-* Added railings around the saferoom.
-<img src="https://i.imgur.com/SGpouJh.jpeg" width="400">
-<img src="https://i.imgur.com/8uuWyTu.jpeg" width="400">
 
 * Added dumpsters behind police barriade after the alley.
 * Added crates in the parking lot.
@@ -80,12 +86,8 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Removed helicopter sounds.
-* Removed the tarp sounds.
 
 ### Particles and Visual Effects
-* Removed the alarm clock light.
-* Removed lightning flashes.
 * Removed wrong way signs behind fences after the alley.
 
 ### Clips
@@ -119,8 +121,3 @@
 * Added infected ladders to get on buildings above the subway entrance.
 <img src="https://i.imgur.com/4TuIoGn.jpeg" width="400">
 <img src="https://i.imgur.com/RO1trhB.jpeg" width="400">
-
-### Blocked Street
-* The street leading to the subway is blocked, survivors are forced to go around it through the parking lot.
-<img src="https://i.imgur.com/lRB8Oup.jpeg" width="400">
-<img src="https://i.imgur.com/ZsrcQ1d.jpeg" width="400">
