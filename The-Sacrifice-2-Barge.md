@@ -7,13 +7,13 @@
 
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.X:** 700  
-**Rework:** 700  
+**larrymod 2.X:** 700  
+**larrymod 3.0:** 700  
 
 ### Tank Ban Range
 **Vanilla:** 0% - 30%  
-**Zonemod 1.9.X:** N/A  
-**Rework:** 72% - 78%  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** 72% - 78%  
 <img src="https://i.imgur.com/Vf2RIl9.jpg" width="400">
 <img src="https://i.imgur.com/daAbVzl.jpg" width="400">
 
@@ -22,8 +22,8 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 <hr>
 
@@ -32,7 +32,6 @@
 > **Developer Note:** Scavenge configs need to add this fix to their scavenge Stripper:Source configs
 
 ### Map Items
-* Made the guns in the small building by the lake after the brick factory always spawn.
 * Removed a useless pill spawn at the end of the map.
 
 ### Ammo Piles
