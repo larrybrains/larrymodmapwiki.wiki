@@ -7,18 +7,23 @@
 
 ### Distance Points
 **Vanilla:** 500  
-**Zonemod 1.9.X:** 700  
-**Rework:** 600  
+**larrymod 2.X:** 600  
+**larrymod 3.0:** 600  
 
 ### Tank Ban Range
 **Vanilla:** Static  
-**Zonemod 1.9.X:** Static  
-**Rework:** Static  
+**larrymod 2.X:** Static  
+**larrymod 3.0:** Static  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -28,6 +33,8 @@
 * Added spawn positions for the L4D2 survivors to help with strange spawn placements when using `thesaccing.vpk` to combine The Passing and The Sacrifice.
 * The 2nd train car door automatically opens 20 seconds after the first one is opened.
 > **Developer Note:** This gives the tank an additional option for getting out of the train car, they can now choose to wait for the door to open to avoid the chip from coming out the front, and encourage survivors to aggressively push the tank to prevent a free escape.
+
+### Dynamic Pathing
 
 ### Map Items
 
