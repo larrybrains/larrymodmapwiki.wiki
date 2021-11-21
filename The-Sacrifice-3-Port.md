@@ -7,18 +7,23 @@
 
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.X:** 700  
-**Rework:** 700  
+**larrymod 2.X:** 700  
+**larrymod 3.0:** 700  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**larrymod 2.X:** N/A  
+**larrymod 3.0:** N/A  
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -30,6 +35,8 @@
 > **Developer Note:** Activating multiple generators will still behave in the same way, just acting as if the RNG had rolled the order specified above.
 * The finale now ends when the button on the bridge is pressed, removing the need to sacrifice a player at the end.
 * Removed the requirement for at least 2 survivors to be alive for the finale to continue.
+
+### Dynamic Pathing
 
 ### Map Items
 * Fixed finale pills disappearing.
@@ -45,7 +52,6 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
-* Disabled jukebox to prevent trolling.
 * Solidified awning on the store.
 * Added missing glass to vehicles.
 
