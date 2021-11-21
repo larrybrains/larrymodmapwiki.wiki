@@ -25,11 +25,18 @@
 **larrymod 2.X:** N/A  
 **larrymod 3.0:** N/A  
 
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
+
 <hr>
 
 ### Director & Event Modification
 * Fixed scavenge spawn positions being incorrect due to the addon that combines The Passing and The Sacrifice causing L4D2 survivors to be used.
 > **Developer Note:** Scavenge configs need to add this fix to their scavenge Stripper:Source configs
+
+### Dynamic Pathing
 
 ### Map Items
 * Removed a useless pill spawn at the end of the map.
