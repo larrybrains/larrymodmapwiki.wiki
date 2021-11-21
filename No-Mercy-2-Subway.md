@@ -9,30 +9,36 @@
 
 ### Distance Points
 **Vanilla:** 500 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 500 <br>
+**larrymod 2.X:** 500 <br>
+**larrymod 3.0:** 500 <br>
 
 ### Tank Ban Range
 **Vanilla:** 53% - 100% <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 
+### Dynamic Pathing
+
 ### Map Items
-* Made the guns on the table after the train cars always spawn, and ensured both T1 guns are available.
+* Made the guns on the table after the train cars always spawn
 
 ### Ammo Piles
 
 ### Hittables
-* Made the 2 white cars on the street unhittable.
 
 ### Exploits Blocked
 * Blocked survivors from standing on the bus stop on the street.
@@ -41,6 +47,7 @@
 
 ### Stuck Spots
 * Blocked a stuck spot in the back of a tunnel in the subway.
+* Blocked a stuck spot near start of map just past the drop vent where survivors could get Stuck at the end of a tunnel
 
 ### Nuisance & Quality of Life Changes
 * Added clipping to make the jump back up to the saferoom easier.
@@ -61,10 +68,8 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Removed helicopter sounds.
 
 ### Particles and Visual Effects
-* Removed lightning flashes.
 
 ### Clips
 * Remove TLS infected clips:
