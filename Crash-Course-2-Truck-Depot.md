@@ -6,18 +6,23 @@
 
 ### Distance Points
 **Vanilla:** 600 <br>
-**Zonemod 1.9.X:** 800 <br>
-**Rework:** 800 <br>
+**larrymod 2.X:** 800 <br>
+**larrymod 3.0:** 800 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -28,6 +33,8 @@
     * Reduced the delay between stages.
     * Survivors no longer have to restart the generator, it will restart by itself as the finale ends.
 * Made the generator to start the finale glow to help unfamiliar players.
+
+### Dynamic Pathing
 
 ### Map Items
 * Fixed finale pills disappearing.
