@@ -9,21 +9,26 @@
 
 ### Distance Points
 **Vanilla:** 700 <br>
-**Zonemod 1.9.X:** 700 <br>
-**Rework:** 700 <br>
+**larrymod 2.X:** 700 <br>
+**larrymod 3.0:** 700 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** 68% - 75% <br>
+**larrymod 2.X:** 64% - 100% <br>
+**larrymod 3.0:** 68% - 75% <br>
 <img src="https://i.imgur.com/obhkte3.jpeg" width="400">
 <img src="https://i.imgur.com/kXqbbwD.jpeg" width="400">
 * Ban range starts at the forklift event trigger, and ends by the van near the end of the street.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** 180 <br>
-**Rework:** 90 <br>
+**larrymod 2.X:** 180 <br>
+**larrymod 3.0:** 90 <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -33,6 +38,8 @@
     * The horde will stop if survivors do not progress, and will resume if the survivors progress far enough (vanilla behaviour).
     * If the horde resumes during tank due to progression, it will spawn **10** common every **10** seconds, instead of the full amount the event normally spawns.
     * Chat prints have been added to inform players of these states.
+
+### Dynamic Pathing
 
 ### Map Items
 * Removed pill spawns by the end saferoom.
@@ -98,7 +105,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
