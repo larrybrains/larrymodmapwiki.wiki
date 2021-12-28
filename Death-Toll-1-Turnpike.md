@@ -9,29 +9,35 @@
 
 ### Distance Points
 **Vanilla:** 400 <br>
-**Zonemod 1.9.X:** 300 <br>
-**Rework:** 400 <br>
+**larrymod 2.X:** 400 <br>
+**larrymod 3.0:** 400 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 * Added a magnum on the car by the bridge.
 * Removed pills in the room above the end saferoom.
 
 ### Ammo Piles
-* Added an ammo pile near the tunnel entrance.
 * Added an ammo pile near the tunnel exit.
 * Made the ammo pile in the maintenance room always spawn.
 
