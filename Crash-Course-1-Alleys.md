@@ -6,18 +6,23 @@
 
 ### Distance Points
 **Vanilla:** 500 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 600 <br>
+**larrymod 2.X:** 500 <br>
+**larrymod 3.0:** 600 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** 2 panic event hordes <br>
-**Zonemod 1.9.X:** 2 panic event hordes <br>
-**Rework:** 1 panic event horde <br>
+**larrymod 2.X:** 2 panic event hordes <br>
+**larrymod 3.0:** 1 panic event horde <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -26,11 +31,11 @@
     * Reduced number of panic event hordes to 1, instead of 2 panic event hordes.
 * Fixed the howitzer explosion not launching the cars by the barrier.
 
+### Dynamic Pathing
+
 ### Map Items
 * Increased melee weapon spawn density.
-* Made a shotgun and SMG always spawn outside the quarantined office building.
 * Made the melee weapon on the table in the quarantined office building always spawn.
-* Made a shotgun and SMG always spawn by the howitzer.
 * Added a melee weapon on the truck by the howitzer.
 * Removed pill spawns in the warehouse by the end saferoom.
 
