@@ -9,13 +9,13 @@
 
 ### Distance Points
 **Vanilla:** 600 <br>
-**Zonemod 1.9.X:** 600 <br>
-**Rework:** 600 <br>
+**larrymod 2.X:** 600 <br>
+**larrymod 3.0:** 600 <br>
 
 ### Tank Ban Range
 **Vanilla:** 0% - 25% <br>
-**Zonemod 1.9.X:** 55% - 80% <br>
-**Rework:** 0% - 22% / 29% - 35% / 50% - 70% <br>
+**larrymod 2.X:** 26% - 55% <br>
+**larrymod 3.0:** 0% - 22% / 29% - 35% / 50% - 70% <br>
 
 <img src="https://i.imgur.com/mTizIxg.jpeg" width="400"><br>
 <img src="https://i.imgur.com/Em351S3.jpeg" width="400">
@@ -29,8 +29,13 @@
 
 ### Event Horde Limit
 **Vanilla:** 2 horde waves <br>
-**Zonemod 1.9.X:** 2 horde waves <br>
-**Rework:** 1 horde wave <br>
+**larrymod 2.X:** 2 horde waves <br>
+**larrymod 3.0:** 1 horde wave <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -39,10 +44,10 @@
 * Fixed the event shortcut door causing map flow to be ~15% higher while it's closed.
 > **Developer Note:** This fixes major inconsistencies with tank spawns later on in the map depending on if teams opened the door or not.
 
+### Dynamic Pathing
+
 ### Map Items
 * Mdke the guns in the room by the gas station always spawn.
-* Removed some pill spawns by the starting saferoom.
-* Removed pill spawns by the end saferoom.
 
 ### Ammo Piles
 * Added an ammo pile in the burger tank.
@@ -73,13 +78,9 @@
 * Added a pipe to stand on at the ladder choke.
 <img src="https://i.imgur.com/U7QGHBq.jpeg" width="400">
 
-* Prevented fall damage at the ladder choke.
-
 ### Map Sounds
-* Removed helicopter sounds.
 
 ### Particles and Visual Effects
-* Removed lightning flashes.
 * Removed wrong way signs.
 
 ### Clips
@@ -90,9 +91,6 @@
 * Remove a clip blocking the gas station roof.
 
 ### Triggers
-* Reduced the damage of the lingering fire from the gas station explosion:
-    * Initial damage per second: 5 (was 10).
-    * Maximum damage per second: 15 (was 20).
 * Removed gas station damage trigger that lingers around long after the explosion.
 * Removed a redundant gas station damage trigger.
 
