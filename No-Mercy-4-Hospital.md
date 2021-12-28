@@ -9,22 +9,29 @@
 
 ### Distance Points
 **Vanilla:** 700 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 500 <br>
+**larrymod 2.X:** 600 <br>
+**larrymod 3.0:** 500 <br>
 
 ### Tank Ban Range
 **Vanilla:** 0% - 25% <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** 45% - 80% <br>
+**larrymod 2.X:** 44% - 79% <br>
+**larrymod 3.0:** 45% - 80% <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 
@@ -53,7 +60,6 @@
 ### Map Sounds
 
 ### Particles and Visual Effects
-* Removed lightning flashes.
 
 ### Clips
 * Allowed ghosts to walk through the breakable walls by the elevator before the event has started.
