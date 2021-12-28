@@ -9,24 +9,29 @@
 
 ### Distance Points
 **Vanilla:** 800 <br>
-**Zonemod 1.9.X:** 800 <br>
-**Rework:** 800 <br>
+**larrymod 2.X:** 800 <br>
+**larrymod 3.0:** 800 <br>
 
 ### Tank Ban Range
 **Vanilla:** 0% - 100% <br>
-**Zonemod 1.9.X:** 0% - 55% <br>
-**Rework:** 0% - 45% <br>
-<img src="https://i.imgur.com/hk24b0X.jpeg" width="400">
-* Ban range starts in the saferoom and ends at the halfway point on the stairs outside the saferoom.
+**larrymod 2.X:** 0% - 100% <br>
+**larrymod 3.0:** 0% - 100% <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 
@@ -43,20 +48,15 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
-* Removed some of the junk props in the large room in the hallway.
 
 ### Props
 
 ### Ladder / Elevator Attack Nerf
 * Prevented fall damage at the ladder choke.
-* Added an additional railing on the ladder choke to reduce deaths.
-<img src="https://i.imgur.com/rDL3amJ.jpeg" width="400">
 
 ### Map Sounds
-* Helicopter sound fades out after a few seconds.
 
 ### Particles and Visual Effects
-* Removed lightning flashes.
 
 ### Clips
 
