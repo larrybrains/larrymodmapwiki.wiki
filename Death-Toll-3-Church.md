@@ -9,18 +9,23 @@
 
 ### Distance Points
 **Vanilla:** 600 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 600 <br>
+**larrymod 2.X:** 600 <br>
+**larrymod 3.0:** 600 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -28,12 +33,13 @@
 * Made the 2 trees on the left side of the graveyard obscured spawns.
 <img src="https://i.imgur.com/fAv9UiA.jpeg" width="400">
 
+### Dynamic Pathing
+
 ### Map Items
 * Made the pistol spawn by the crashed bus a multiple pickup spawn.
 * Added an additional weapon spawn in the pill cabinet hut, and ensured both T1s spawn there.
 
 ### Ammo Piles
-* Added an ammo pile in the trainyard office.
 
 ### Hittables
 * Made 1 of the cars by the graveyard unhittable.
@@ -57,7 +63,6 @@
 <img src="https://i.imgur.com/10AYno2.jpeg" width="400">
 
 * Allowed the breakable window in the shed by the church to be broken without opening the door.
-* Made the gravestones only breakable by tanks.
 * Blocked LOS in church window behind the map.
 * Removed filing cabinets in the saferoom that prevented the door from opening inwards.
 
