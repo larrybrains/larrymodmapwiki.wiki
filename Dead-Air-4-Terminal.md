@@ -18,6 +18,7 @@
 **larrymod 3.0:** 80% - 100%<br>
 
 <img src="https://i.imgur.com/dJChyHX.jpeg" width="400">
+
 * Ban range starts just before the metal detectors and lasts for the rest of the map
 
 ### Event Horde Limit
