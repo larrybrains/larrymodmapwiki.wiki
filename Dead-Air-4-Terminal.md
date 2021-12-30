@@ -9,30 +9,43 @@
 
 ### Distance Points
 **Vanilla:** 700<br>
-**Zonemod 1.9.X:** 500<br>
-**Rework:** 500<br>
+**larrymod 2.X:** 600<br>
+**larrymod 3.0:** 600<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** 80% - 100%<br>
+
+<img src="https://i.imgur.com/dJChyHX.jpeg" width="400">
+* Ban range starts just before the metal detectors and lasts for the rest of the map
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** Removed metal detector gauntlet<br>
-**Rework:** Removed metal detector gauntlet<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 * Removed scripted common spawns from both events.
-* The metal detector event will end when the survivors reach the saferoom (if event is enabled).
+* Reworked the metal detector gauntlet event:
+    * Significantly reduced the intensity of the horde during the event.
+    * Added a button to end the event early.
+<img src="https://i.imgur.com/SuQ3viG.jpeg" width="400">
+
+* The event will end when the survivors reach the saferoom (regardless of the added button).
+
+### Dynamic Pathing
 
 ### Map Items
-* Made the guns after the conference rooms always be a shotgun and SMG.
 
 ### Ammo Piles
-* Added an ammo pile in the conference room on the corner.
 * Made the ammo pile after the van event by the check-in desks always spawn.
 * Made the ammo pile by the atlas globe always spawn.
 
