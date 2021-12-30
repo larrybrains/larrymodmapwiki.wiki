@@ -9,26 +9,35 @@
 
 ### Distance Points
 **Vanilla:** 600<br>
-**Zonemod 1.9.X:** 600<br>
-**Rework:** 600<br>
+**larrymod 2.X:** 600<br>
+**larrymod 3.0:** 600<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** Yes<br>
 
 <hr>
 
 ### Director & Event Modification
 
+### Dynamic Pathing
+* If alternate route is selected, fences are added blocking the path after the ramp in the garage to force survivors around on a longer path.
+<img src="https://i.imgur.com/tJyxhNh.jpeg" width="400">
+<img src="https://i.imgur.com/CAUOwb2.jpeg" width="400">
+
 ### Map Items
 * Allowed the chrome and silenced SMG to spawn in the saferoom.
-* Added an additional weapon spawn before the power station and ensured both T1 guns spawn.
 * Removed pill spawns by the end saferoom.
 
 ### Ammo Piles
@@ -73,10 +82,6 @@
 
 * Added boxes on the parking lot ramp.
 <img src="https://i.imgur.com/B3j55J4.jpeg" width="400">
-
-* Added fences blocking the path after the ramp in the garage to force survivors around on a longer path.
-<img src="https://i.imgur.com/tJyxhNh.jpeg" width="400">
-<img src="https://i.imgur.com/CAUOwb2.jpeg" width="400">
 
 * Added concrete bags before the terminal walkway.
 <img src="https://i.imgur.com/A42SReF.jpeg" width="400">
