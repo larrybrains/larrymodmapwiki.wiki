@@ -9,32 +9,35 @@
 
 ### Distance Points
 **Vanilla:** 500<br>
-**Zonemod 1.9.X:** 600<br>
-**Rework:** 500<br>
+**larrymod 2.X:** 600<br>
+**larrymod 3.0:** 500<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 
+### Dynamic Pathing
+
 ### Map Items
 * Allowed the chrome and silenced SMG to spawn in the saferoom.
-* Made the gun in the apartment before the event always spawn and added an additional gun spawn.
 * Removed pill spawns by the end saferoom.
 
 ### Ammo Piles
-* Made the ammo pile before the event always spawn.
-* Made the ammo pile in the offices always spawn.
-* Added an ammo pile in the office reception.
 
 ### Hittables
 
@@ -65,7 +68,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Dumpster squeaking sound fades out after a few seconds.
 
 ### Particles and Visual Effects
 
