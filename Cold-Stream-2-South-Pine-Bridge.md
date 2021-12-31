@@ -8,20 +8,25 @@
 
 ### Distance Points
 **Vanilla:** 600<br>
-**Zonemod 1.9.X:** 600<br>
-**Rework:** 600<br>
+**larrymod 2.X:** 600<br>
+**larrymod 3.0:** 600<br>
 
 ### Tank Ban Range
 **Vanilla:** Static<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** 82% - 100%<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** 82% - 100%<br>
 * Ban range starts just before the event.
 <img src="https://i.imgur.com/dbzQK7R.jpeg" width="400">
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** No Event<br>
-**Rework:** 120<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** 120<br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -31,6 +36,8 @@
 * Increased the delay between exploding the barrels and the event starting.
 * Prevented the event explosion from damaging players.
 * The event will stop once survivors reach the door at the end of the tunnel.
+
+### Dynamic Pathing
 
 ### Map Items
 
@@ -71,7 +78,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Event alarm sound fades out after a few seconds.
 
 ### Particles and Visual Effects
 * Removed bright light in the tunnel.
