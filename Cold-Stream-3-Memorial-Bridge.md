@@ -8,25 +8,32 @@
 
 ### Distance Points
 **Vanilla:** 700<br>
-**Zonemod 1.9.X:** 700<br>
-**Rework:** 700<br>
+**larrymod 2.X:** 700<br>
+**larrymod 3.0:** 700<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** 52% - 64%<br>
+**larrymod 2.X:** 53% - 80%<br>
+**larrymod 3.0:** 52% - 64%<br>
 * Ban range starts before the fuel tanker explosion on the bridge and ends by the ladder to climb down the bridge.
 <img src="https://i.imgur.com/7juRXUA.jpeg" width="400">
 <img src="https://i.imgur.com/hocXX2X.jpeg" width="400">
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 
@@ -47,8 +54,6 @@
 * Added missing glass to vehicles.
 
 ### Props
-* Added a trailer blocking the gap in the fence by the saferoom ladder choke.
-<img src="https://i.imgur.com/QQSppf0.jpeg" width="400">
 
 * Added fences to reduce death potential by the ladder at the end of the bridge.
 <img src="https://i.imgur.com/2M1RcWs.jpeg" width="400">
