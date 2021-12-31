@@ -9,29 +9,33 @@
 
 ### Distance Points
 **Vanilla:** 500 <br>
-**Zonemod 1.9.X:** 400 <br>
-**Rework:** 400 <br>
+**larrymod 2.X:** 500 <br>
+**larrymod 3.0:** 400 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 
+### Dynamic Pathing
+
 ### Map Items
 * Added a fire axe in the stairwell outside the saferoom.
-* Made both T1 guns always spawn in the office.
-* Made both T1 guns always spawn by the alarmed door.
 * Added a potential melee spawn in the storage room with the alarmed door.
-* Made both T1 guns always spawn on the table outside in the train depot.
 * Removed a set of pills by the end saferoom.
 
 ### Ammo Piles
@@ -75,7 +79,6 @@
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
-* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
