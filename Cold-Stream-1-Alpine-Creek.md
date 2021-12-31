@@ -8,26 +8,33 @@
 
 ### Distance Points
 **Vanilla:** 500 <br>
-**Zonemod 1.9.X:** 500 <br>
-**Rework:** 300 <br>
+**larrymod 2.X:** 500 <br>
+**larrymod 3.0:** 300 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** 87% - 100% <br>
+**larrymod 2.X:** 83% - 100% <br>
+**larrymod 3.0:** 87% - 100% <br>
 * Ban range starts just before the one way drop at the end of the map.
 <img src="https://i.imgur.com/zypFQg2.jpeg" width="400">
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 * Removed scripted common spawns inside the bunker.
 * Made the bunker door open with a single button press.
+
+### Dynamic Pathing
 
 ### Map Items
 
