@@ -6,18 +6,23 @@
 
 ### Distance Points
 **Vanilla:** 1000 <br>
-**Zonemod 1.9.X:** 1000 <br>
-**Rework:** 1000 <br>
+**larrymod 2.X:** 1000 <br>
+**larrymod 3.0:** 1000 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** 0% - 40% <br>
-**Rework:** 0% - 30% <br>
+**larrymod 2.X:** 0% - 40% <br>
+**larrymod 3.0:** 0% - 30% <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -28,6 +33,8 @@
         * The original 8 cans will still spawn, allowing survivors to choose which cans they want to risk getting.
     * Reduced the maximum amount of horde and increased the time between waves during the scavenge section.
 > **Developer Note:** Due to limitations with modifying finale scripts, this applies to all configs
+
+### Dynamic Pathing
 
 ### Saferoom Items
 
