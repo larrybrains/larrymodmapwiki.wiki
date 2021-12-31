@@ -8,26 +8,32 @@
 
 ### Distance Points
 **Vanilla:** 800<br>
-**Zonemod 1.9.X:** 800<br>
-**Rework:** 600<br>
+**larrymod 2.X:** 800<br>
+**larrymod 3.0:** 600<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** N/A<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** No Event<br>
-**Rework:** N/A<br>
+**larrymod 2.X:** N/A<br>
+**larrymod 3.0:** N/A<br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 * Removed the tank spawn by the escape vehicle.
 
+### Dynamic Pathing
+
 ### Map Items
-* Removed item spawns throughout the map.
 * Added 2 guaranteed pill spawns by the tank at the drop.
 
 ### Ammo Piles
