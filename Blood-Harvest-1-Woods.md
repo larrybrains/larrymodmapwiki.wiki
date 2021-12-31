@@ -9,24 +9,31 @@
 
 ### Distance Points
 **Vanilla:** 400 <br>
-**Zonemod 1.9.X:** 300 <br>
-**Rework:** 300 <br>
+**larrymod 2.X:** 400 <br>
+**larrymod 3.0:** 300 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** 0% - 57% <br>
-**Rework:** 0% - 50% <br>
+**larrymod 2.X:** 0% - 57% <br>
+**larrymod 3.0:** 0% - 50% <br>
 <img src="https://i.imgur.com/q4aL2Cp.jpg" width="400">
 * Ban range starts at the start of the map, and ends before the rope bridge.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 * Added a fire axe in a tree outside the saferoom.
