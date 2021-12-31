@@ -9,20 +9,25 @@
 
 ### Distance Points
 **Vanilla:** 600 <br>
-**Zonemod 1.9.X:** 400 <br>
-**Rework:** 500 <br>
+**larrymod 2.X:** 600 <br>
+**larrymod 3.0:** 500 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** 70% - 100% <br>
-**Rework:** 81% - 100% <br>
+**larrymod 2.X:** 70% - 100% <br>
+**larrymod 3.0:** 81% - 100% <br>
 <img src="https://i.imgur.com/Wub5Wuf.jpeg" width="400">
 * Ban range starts when approaching the bridge, and lasts for the rest of the map.
 
 ### Event Horde Limit
 **Vanilla:** Infinite <br>
-**Zonemod 1.9.X:** 90 <br>
-**Rework:** 60 <br>
+**larrymod 2.X:** Infinite <br>
+**larrymod 3.0:** 60 <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
@@ -31,13 +36,13 @@
 * Removed scripted common spawns when the event is triggered.
 * The event will now stop once survivors reach the saferoom.
 
+### Dynamic Pathing
+
 ### Map Items
 * Added a magnum spawn in saferoom.
 * Added a potential melee spawn on the shelves in the room after the ramp.
-* Made both T1 weapons spawn on the table by the tunnel exit.
 
 ### Ammo Piles
-* Added an ammo pile outside room after the ramp.
 * Added an ammo pile at the camp site after the ramp.
 * Made the ammo pile in the barn always spawn.
 
