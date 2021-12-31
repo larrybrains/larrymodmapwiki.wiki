@@ -9,35 +9,39 @@
 
 ### Distance Points
 **Vanilla:** 700 <br>
-**Zonemod 1.9.X:** 400 <br>
-**Rework:** 500 <br>
+**larrymod 2.X:** 600 <br>
+**larrymod 3.0:** 500 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** 39% - 54% <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** 39% - 54% <br>
 <img src="https://i.imgur.com/Eo3vjE8.jpeg" width="400">
 <img src="https://i.imgur.com/fyGC7Qi.jpeg" width="400">
 * Ban range starts outside the warehouse entrance, and ends when approaching the exit from behind.
 
 ### Event Horde Limit
 **Vanilla:** Infinite <br>
-**Zonemod 1.9.X:** 60 <br>
-**Rework:** 60 <br>
+**larrymod 2.X:** Infinite <br>
+**larrymod 3.0:** 60 <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 * Removed scripted common spawns when the event is triggered.
 
+### Dynamic Pathing
+
 ### Map Items
 * Removed an unreachable pill spawn on the warehouse rafters.
-* Made both T1 guns always spawn in warehouse.
-* Made both T1 guns always spawn in the raised house.
 
 ### Ammo Piles
-* Made the ammo piles in the warehouse and raised house always spawn.
-* Added an ammo pile on platform by warehouse entrance.
+* Added an ammo pile near the crashed train behind the warehouse.
 * Added an ammo pile after dropping out of the final house.
 
 ### Hittables
@@ -58,10 +62,6 @@
 * Added clipping to stop players getting stuck under awning after exiting the final house.
 
 ### Props
-* Added a plank to allow survivors back up the one way drop before the warehouse.
-<img src="https://i.imgur.com/fnutrW5.jpeg" width="400">
-
-> **Developer Note:** This is no longer a one way drop.
 * Added fences on the path behind the warehouse.
 * Added a truck by the fences on the path behind the warehouse.
 <img src="https://i.imgur.com/R7lLj5K.jpg" width="400">
@@ -106,17 +106,6 @@
 
 * Added an infected ladder to get on the bridge from above the end saferoom.
 * Fixed an unusable infected ladder on the fence by the final house.
-
-### Warehouse Path Rework
-* Added barriers to block the warehouse entrances and exits.
-    * Survivors must go around the outside of the warehouse and press a button to open the barriers if they want to go inside the warehouse.
-    * The button can be found in the room with the forklift.
-    * The button will be highlighted if survivors stand in front of the normal entrance.
-    * Tanks can break the barriers.
-<img src="https://i.imgur.com/I2SRLoM.jpg" width="400">
-<img src="https://i.imgur.com/i2aDgdq.jpg" width="400">
-<img src="https://i.imgur.com/h5ldSFR.jpeg" width="400">
-<img src="https://i.imgur.com/EyAWk8q.jpeg" width="400">
 
 ### Warehouse Awning
 * Added an awning to the front of the warehouse, like it had in L4D1.
