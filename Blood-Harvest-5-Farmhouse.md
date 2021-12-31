@@ -9,24 +9,31 @@
 
 ### Distance Points
 **Vanilla:** 800 <br>
-**Zonemod 1.9.X:** 800 <br>
-**Rework:** 800 <br>
+**larrymod 2.X:** 800 <br>
+**larrymod 3.0:** 800 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** 80% - 100% <br>
-**Rework:** 80% - 100% <br>
+**larrymod 2.X:** 80% - 100% <br>
+**larrymod 3.0:** 80% - 100% <br>
 <img src="https://i.imgur.com/UQihGl3.jpeg" width="400">
 * Ban range starts just before the one way drop, and lasts for the rest of the map.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
+
+### Dynamic Pathing
 
 ### Map Items
 * Fixed finale pills disappearing.
