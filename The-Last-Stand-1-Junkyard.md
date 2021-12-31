@@ -6,24 +6,31 @@
 
 ### Distance Points
 **Vanilla:** 800 <br>
-**Zonemod 1.9.X:** 800 <br>
-**Rework:** 800 <br>
+**larrymod 2.X:** 800 <br>
+**larrymod 3.0:** 800 <br>
 
 ### Tank Ban Range
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
-**Zonemod 1.9.X:** N/A <br>
-**Rework:** N/A <br>
+**larrymod 2.X:** N/A <br>
+**larrymod 3.0:** N/A <br>
+
+### Dynamic Pathing
+**Vanilla:** N/A<br>
+**larrymod 2.X:** No<br>
+**larrymod 3.0:** No<br>
 
 <hr>
 
 ### Director & Event Modification
 * Reduced the difficulty of the junkyard event:
     * Reduced the size of hordes that spawn when starting the generators.
+
+### Dynamic Pathing
 
 ### Map Items
 
