@@ -76,18 +76,3 @@
 ### The Last Stand
 1. [Junkyard](https://github.com/larrybrains/larrymodmapwiki/wiki/The-Last-Stand-1-Junkyard)
 2. [Lighthouse](https://github.com/larrybrains/larrymodmapwiki/wiki/The-Last-Stand-2-Lighthouse)
-
-## [Custom Campaigns](https://github.com/larrybrains/larrymodmapwiki/wiki/Map-Changes#custom-campaigns)
-### Dead Before Dawn DC
-1. [Anna Is Gone](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Before-Dawn-DC-1-Anna-Is-Gone)
-2. [The Mall](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Before-Dawn-DC-2-The-Mall)
-3. [Clean Up](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Before-Dawn-DC-3-Clean-Up)
-4. [Undead Center](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Before-Dawn-DC-4-Undead-Center)
-5. [New Dawn](https://github.com/larrybrains/larrymodmapwiki/wiki/Dead-Before-Dawn-DC-5-New-Dawn)
-
-### Detour Ahead
-1. [Detour](https://github.com/larrybrains/larrymodmapwiki/wiki/Detour-Ahead-1-Detour)
-2. [Road](https://github.com/larrybrains/larrymodmapwiki/wiki/Detour-Ahead-2-Road)
-3. [Warehouse](https://github.com/larrybrains/larrymodmapwiki/wiki/Detour-Ahead-3-Warehouse)
-4. [On A Rail](https://github.com/larrybrains/larrymodmapwiki/wiki/Detour-Ahead-4-On-A-Rail)
-5. [Final Road](https://github.com/larrybrains/larrymodmapwiki/wiki/Detour-Ahead-5-Final-Road)
